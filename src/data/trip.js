@@ -158,7 +158,7 @@ const trip = {
         }
       ]
     },
-    "recommendation": "Tutte le mete sotto i 500 € a persona (volo/trasporto + alloggio + cibo). Più economiche: Pollino - Morano Calabro ~343 €, Gozo e Malta ~376 €, Lago di Bolsena e Tuscia ~384 €, Matera e Sassi ~390 €. Usa i filtri per interessi, clima e budget: voli e traghetti sono stime, da ricontrollare quando escono le tariffe di agosto 2027.",
+    "recommendation": "Tutte le mete sotto i 500 € a persona (volo/trasporto + alloggio + cibo). Più economiche: Interrail: Cracovia - Bratislava - Budapest ~206 €, Interrail: Bucarest - Sofia ~219 €, Interrail: Sofia - Belgrado ~222 €, Interrail: Praga - Vienna - Bratislava ~238 €. Usa i filtri per interessi, clima e budget: voli e traghetti sono stime, da ricontrollare quando escono le tariffe di agosto 2027.",
     "excluded": [
       {
         "name": "Porto (volo FCO 175 + accesso 35, appart. 148 a testa)",
@@ -302,6 +302,10 @@ const trip = {
       },
       {
         "name": "Interrail Global Pass 4 gg (adulti 283 EUR + prenotazioni + alloggi)",
+        "allIn": 620
+      },
+      {
+        "name": "Interrail Global Pass 10 persone",
         "allIn": 620
       },
       {
@@ -3565,6 +3569,969 @@ const trip = {
           "title": "Giorno 7 – 7 Ago",
           "steps": [
             "Sab 7: Rientro in auto a Napoli (~3h30)"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "interrail-cracovia-bratislava-budapest",
+      "name": "Interrail: Cracovia - Bratislava - Budapest",
+      "country": "Polonia, Slovacchia, Ungheria",
+      "flag": "🌍",
+      "area": "estero",
+      "zone": "tour",
+      "why": "Tre capitali storiche in 6 notti, voli Ryanair open-jaw (in Katowice, out Budapest) e bus FlixBus a pochi euro: la combinazione piu economica tra quelle a 3 stati.",
+      "vibe": "tour, citta, cultura",
+      "interests": [
+        "tour",
+        "citta",
+        "cultura",
+        "estero",
+        "interrail",
+        "treno",
+        "bus",
+        "budget",
+        "capitali",
+        "terme"
+      ],
+      "climate": "Estate calda e soleggiata, 24-30 gradi",
+      "modes": [
+        "volo",
+        "bus"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 22,
+      "foodNote": "22",
+      "localPerPerson": 8,
+      "transferNote": "",
+      "bookingQuery": "Interrail: Cracovia",
+      "highlights": [
+        "Cracovia: Rynek, Wawel, Kazimierz",
+        "Bratislava: centro storico e castello",
+        "Budapest: Parlamento, Bastione, bagni termali"
+      ],
+      "pros": [
+        "Il piu economico tra i 3 stati",
+        "Voli diretti Ryanair",
+        "Cibo molto economico in Polonia e Slovacchia"
+      ],
+      "cons": [
+        "Bus lunghi (Cracovia-Bratislava ~6h)",
+        "Budapest: miglior appartamento costa ma solo 7,4",
+        "Prezzi bus stimati, da confermare"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo NAP-Katowice (Ryanair, 1 ago)",
+          "detail": "Ryanair 09:40-11:45 diretto",
+          "perPerson": 68,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20NAP%20to%20KTW%20on%202027-08-01&curr=EUR&hl=it"
+        },
+        {
+          "id": "t1",
+          "label": "Bus Katowice-Cracovia",
+          "detail": "FlixBus/bus ~1h, da circa 5-10 euro",
+          "perPerson": 10,
+          "estimate": true,
+          "source": "stima su FlixBus/Omio (non data specifica)",
+          "url": "https://www.flixbus.com/bus-routes/bus-katowice-krakow"
+        },
+        {
+          "id": "t2",
+          "label": "Bus Cracovia-Bratislava",
+          "detail": "FlixBus ~6h, da circa 17-30 euro",
+          "perPerson": 20,
+          "estimate": true,
+          "source": "stima su FlixBus/Omio (non data specifica)",
+          "url": "https://www.flixbus.com/bus-routes/bus-krakow-bratislava"
+        },
+        {
+          "id": "t3",
+          "label": "Bus Bratislava-Budapest",
+          "detail": "FlixBus/RegioJet ~2h30, circa 10 euro",
+          "perPerson": 10,
+          "estimate": true,
+          "source": "stima su Omio media bus ~10 euro",
+          "url": "https://www.flixbus.com/bus-routes/bus-bratislava-budapest"
+        },
+        {
+          "id": "t4",
+          "label": "Volo Budapest-NAP (Ryanair, 7 ago)",
+          "detail": "Ryanair 13:15-14:55 diretto",
+          "perPerson": 47,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20BUD%20to%20NAP%20on%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Cracovia 2 notti (1-3 ago): Corner House Residence (Felicjanek 10)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 338,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/pl/duplex-penthouse-with-hammock.html",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Bratislava 2 notti (3-5 ago): Apartment Olivia - Old Town (Obchodna 53)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 473,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/sk/downtown-apartment-olivia.html",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Budapest 2 notti (5-7 ago): Des!gn Apartments FashionStreet (Vaci utca 18)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 537,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/hu/fashionstreet-top-location-suites.html",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Dom 1: volo NAP-Katowice 09:40",
+            "bus per Cracovia",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Lun 2: Cracovia: Rynek, Wawel, Kazimierz, cena polacca"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Mar 3: check-out",
+            "FlixBus per Bratislava (~6h)",
+            "sera in centro"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Mer 4: Bratislava: castello, Devin o battello sul Danubio"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Gio 5: check-out",
+            "bus per Budapest (~2h30)",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Ven 6: Budapest: Parlamento, Bastione dei Pescatori, bagni termali"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Sab 7: volo Ryanair BUD-NAP 13:15"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "interrail-praga-bratislava-budapest",
+      "name": "Interrail: Praga - Bratislava - Budapest",
+      "country": "Repubblica Ceca, Slovacchia, Ungheria",
+      "flag": "🌍",
+      "area": "estero",
+      "zone": "tour",
+      "why": "Volo easyJet diretto su Praga e rientro Ryanair da Budapest; treni/bus brevi tra le tre capitali (Praga-Bratislava ~4h, Bratislava-Budapest ~2h30).",
+      "vibe": "tour, citta, cultura",
+      "interests": [
+        "tour",
+        "citta",
+        "cultura",
+        "estero",
+        "interrail",
+        "treno",
+        "bus",
+        "budget",
+        "capitali",
+        "terme"
+      ],
+      "climate": "Estate calda, 24-30 gradi, possibili temporali",
+      "modes": [
+        "volo",
+        "treno",
+        "bus"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 25,
+      "foodNote": "25",
+      "localPerPerson": 8,
+      "transferNote": "",
+      "bookingQuery": "Interrail: Praga",
+      "highlights": [
+        "Praga: Ponte Carlo e Citta Vecchia",
+        "Bratislava",
+        "Budapest e terme"
+      ],
+      "pros": [
+        "Volo diretto andata e ritorno",
+        "Tre capitali iconiche",
+        "Tratte brevi"
+      ],
+      "cons": [
+        "Praga e la piu cara del giro",
+        "Tariffa Praga-Bratislava non verificata"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo NAP-Praga (easyJet, 1 ago)",
+          "detail": "easyJet 13:05-15:05 diretto",
+          "perPerson": 72,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20NAP%20to%20PRG%20on%202027-08-01&curr=EUR&hl=it"
+        },
+        {
+          "id": "t1",
+          "label": "Treno/bus Praga-Bratislava",
+          "detail": "RegioJet/FlixBus ~4h, circa 12-18 euro",
+          "perPerson": 15,
+          "estimate": true,
+          "source": "stima, tariffa non verificata",
+          "url": "https://www.flixbus.com/bus-routes/bus-prague-bratislava"
+        },
+        {
+          "id": "t2",
+          "label": "Bus Bratislava-Budapest",
+          "detail": "FlixBus/RegioJet ~2h30, circa 10 euro",
+          "perPerson": 10,
+          "estimate": true,
+          "source": "stima su Omio media bus ~10 euro",
+          "url": "https://www.flixbus.com/bus-routes/bus-bratislava-budapest"
+        },
+        {
+          "id": "t3",
+          "label": "Volo Budapest-NAP (Ryanair, 7 ago)",
+          "detail": "Ryanair 13:15-14:55 diretto",
+          "perPerson": 47,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20BUD%20to%20NAP%20on%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Praga 2 notti (1-3 ago): Large Historic Home by Charles Bridge",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 553,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/cz/stunning-amp-spacious-2bdr-apt-in-center-prague1.html",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Bratislava 2 notti (3-5 ago): Apartment Olivia - Old Town",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 473,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/sk/downtown-apartment-olivia.html",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Budapest 2 notti (5-7 ago): Des!gn Apartments FashionStreet",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 537,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/hu/fashionstreet-top-location-suites.html",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Dom 1: volo NAP-Praga 13:05",
+            "check-in a Praga"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Lun 2: Praga: Citta Vecchia, Ponte Carlo, Castello"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Mar 3: check-out",
+            "treno/bus per Bratislava (~4h)"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Mer 4: Bratislava: centro e castello"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Gio 5: check-out",
+            "bus per Budapest (~2h30)"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Ven 6: Budapest: Parlamento, Bastione, terme"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Sab 7: volo Ryanair BUD-NAP 13:15"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "interrail-bratislava-vienna-budapest",
+      "name": "Interrail: Bratislava - Vienna - Budapest",
+      "country": "Slovacchia, Austria, Ungheria",
+      "flag": "🌍",
+      "area": "estero",
+      "zone": "tour",
+      "why": "Classico triangolo danubiano: tre capitali a 1-2 ore l'una dall'altra, volo Wizz in andata su Bratislava e Ryanair di ritorno da Budapest.",
+      "vibe": "tour, citta, cultura",
+      "interests": [
+        "tour",
+        "citta",
+        "cultura",
+        "estero",
+        "interrail",
+        "treno",
+        "bus",
+        "budget",
+        "capitali",
+        "musica"
+      ],
+      "climate": "Estate calda, 25-31 gradi",
+      "modes": [
+        "volo",
+        "treno",
+        "bus"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 25,
+      "foodNote": "25",
+      "localPerPerson": 8,
+      "transferNote": "",
+      "bookingQuery": "Interrail: Bratislava",
+      "highlights": [
+        "Vienna: Ring, Schonbrunn, Naschmarkt",
+        "Bratislava",
+        "Budapest"
+      ],
+      "pros": [
+        "Distanze brevissime",
+        "3 capitali, alta resa culturale"
+      ],
+      "cons": [
+        "Vienna e cara: appartamento in zona Favoriten fuori centro",
+        "Tariffe bus/treno non verificate"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo NAP-Bratislava (Wizz Air, 1 ago)",
+          "detail": "Wizz 16:40-18:25 diretto",
+          "perPerson": 66,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20NAP%20to%20BTS%20on%202027-08-01&curr=EUR&hl=it"
+        },
+        {
+          "id": "t1",
+          "label": "Bus/treno Bratislava-Vienna",
+          "detail": "~1h, circa 5-12 euro",
+          "perPerson": 10,
+          "estimate": true,
+          "source": "stima, tariffa non verificata",
+          "url": "https://www.flixbus.com/bus-routes/bus-bratislava-vienna"
+        },
+        {
+          "id": "t2",
+          "label": "Bus/treno Vienna-Budapest",
+          "detail": "~2h30-3h, circa 12-20 euro",
+          "perPerson": 15,
+          "estimate": true,
+          "source": "stima, tariffa non verificata",
+          "url": "https://www.flixbus.com/bus-routes/bus-vienna-budapest"
+        },
+        {
+          "id": "t3",
+          "label": "Volo Budapest-NAP (Ryanair, 7 ago)",
+          "detail": "Ryanair 13:15-14:55 diretto",
+          "perPerson": 47,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20BUD%20to%20NAP%20on%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Bratislava 2 notti (1-3 ago): Apartment Olivia - Old Town (prezzo rilevato 3-5 ago)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 473,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/sk/downtown-apartment-olivia.html",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Vienna 2 notti (3-5 ago): Apartment house in Vienna (Favoriten)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 531,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/at/apartment-14-wien.html",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Budapest 2 notti (5-7 ago): Des!gn Apartments FashionStreet",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 537,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/hu/fashionstreet-top-location-suites.html",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Dom 1: volo NAP-Bratislava 16:40",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Lun 2: Bratislava: centro, castello"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Mar 3: check-out",
+            "treno per Vienna (~1h)",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Mer 4: Vienna: Ring, Schonbrunn"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Gio 5: check-out",
+            "treno/bus per Budapest"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Ven 6: Budapest: Parlamento, terme"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Sab 7: volo Ryanair BUD-NAP 13:15"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "interrail-praga-vienna-bratislava",
+      "name": "Interrail: Praga - Vienna - Bratislava",
+      "country": "Repubblica Ceca, Austria, Slovacchia",
+      "flag": "🌍",
+      "area": "estero",
+      "zone": "tour",
+      "why": "Volo diretto easyJet su Praga e ritorno diretto Wizz da Bratislava a soli 25 euro: il rientro piu economico di tutto il giro.",
+      "vibe": "tour, citta, cultura",
+      "interests": [
+        "tour",
+        "citta",
+        "cultura",
+        "estero",
+        "interrail",
+        "treno",
+        "bus",
+        "budget",
+        "capitali",
+        "musica"
+      ],
+      "climate": "Estate calda, 24-30 gradi",
+      "modes": [
+        "volo",
+        "treno",
+        "bus"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 25,
+      "foodNote": "25",
+      "localPerPerson": 8,
+      "transferNote": "",
+      "bookingQuery": "Interrail: Praga",
+      "highlights": [
+        "Praga",
+        "Vienna",
+        "Bratislava"
+      ],
+      "pros": [
+        "Ritorno a 25 euro",
+        "Voli diretti",
+        "Citta di grande interesse"
+      ],
+      "cons": [
+        "Praga e Vienna sono care",
+        "Tariffe treno/bus non verificate"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo NAP-Praga (easyJet, 1 ago)",
+          "detail": "easyJet 13:05-15:05 diretto",
+          "perPerson": 72,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20NAP%20to%20PRG%20on%202027-08-01&curr=EUR&hl=it"
+        },
+        {
+          "id": "t1",
+          "label": "Treno/bus Praga-Vienna",
+          "detail": "RegioJet/FlixBus ~4h, circa 15-25 euro",
+          "perPerson": 20,
+          "estimate": true,
+          "source": "stima, tariffa non verificata",
+          "url": "https://www.flixbus.com/bus-routes/bus-prague-vienna"
+        },
+        {
+          "id": "t2",
+          "label": "Bus/treno Vienna-Bratislava",
+          "detail": "~1h, circa 5-12 euro",
+          "perPerson": 8,
+          "estimate": true,
+          "source": "stima, tariffa non verificata",
+          "url": "https://www.flixbus.com/bus-routes/bus-vienna-bratislava"
+        },
+        {
+          "id": "t3",
+          "label": "Volo Bratislava-NAP (Wizz Air, 7 ago)",
+          "detail": "Wizz 13:10-14:55 diretto",
+          "perPerson": 25,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20BTS%20to%20NAP%20on%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Praga 2 notti (1-3 ago): Large Historic Home by Charles Bridge",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 553,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/cz/stunning-amp-spacious-2bdr-apt-in-center-prague1.html",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Vienna 2 notti (3-5 ago): Apartment house in Vienna (Favoriten)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 531,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/at/apartment-14-wien.html",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Bratislava 2 notti (5-7 ago): Apartment Olivia - Old Town (prezzo rilevato 3-5 ago)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 473,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/sk/downtown-apartment-olivia.html",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Dom 1: volo NAP-Praga 13:05",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Lun 2: Praga: Citta Vecchia, Ponte Carlo, Castello"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Mar 3: check-out",
+            "treno per Vienna (~4h)"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Mer 4: Vienna: Ring, Schonbrunn"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Gio 5: check-out",
+            "treno per Bratislava (~1h)"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Ven 6: Bratislava: centro e castello"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Sab 7: volo Wizz BTS-NAP 13:10"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "interrail-sofia-belgrado",
+      "name": "Interrail: Sofia - Belgrado",
+      "country": "Bulgaria, Serbia",
+      "flag": "🌍",
+      "area": "estero",
+      "zone": "tour",
+      "why": "Giro balcanico con appartamenti molto economici (Sofia e Belgrado), volo Wizz diretto su Sofia e rientro da Belgrado.",
+      "vibe": "tour, citta, cultura",
+      "interests": [
+        "tour",
+        "citta",
+        "cultura",
+        "estero",
+        "interrail",
+        "treno",
+        "bus",
+        "budget",
+        "balcani",
+        "vita notturna"
+      ],
+      "climate": "Estate calda, 28-34 gradi",
+      "modes": [
+        "volo",
+        "bus"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 20,
+      "foodNote": "20",
+      "localPerPerson": 8,
+      "transferNote": "",
+      "bookingQuery": "Interrail: Sofia",
+      "highlights": [
+        "Sofia: centro e monte Vitosha",
+        "Belgrado: Kalemegdan e Skadarlija"
+      ],
+      "pros": [
+        "Appartamenti economici",
+        "Cibo e vita notturna a basso costo"
+      ],
+      "cons": [
+        "Solo 2 stati",
+        "Bus di 8h",
+        "Rientro da Belgrado con scalo: prezzo incerto (101-159)"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo NAP-Sofia (Wizz Air, 1 ago)",
+          "detail": "Wizz 14:10-16:55 diretto",
+          "perPerson": 66,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20NAP%20to%20SOF%20on%202027-08-01&curr=EUR&hl=it"
+        },
+        {
+          "id": "t1",
+          "label": "Bus Sofia-Belgrado",
+          "detail": "Bus/FlixBus ~8h, circa 37 euro (Omio/Obilet)",
+          "perPerson": 37,
+          "estimate": true,
+          "source": "Omio/Obilet tariffa 'da' non datata",
+          "url": "https://www.flixbus.com/bus-routes/bus-sofia-belgrade"
+        },
+        {
+          "id": "t2",
+          "label": "Volo Belgrado-NAP (7 ago)",
+          "detail": "Voli con scalo da 159 euro in elenco; Google indica 'da 101'. Uso 159 (prudente)",
+          "perPerson": 159,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20BEG%20to%20NAP%20on%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Sofia 3 notti (1-4 ago): 3BDR Top Center Retreat",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 439,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/bg/3bdr-top-center-retreat-city-heart-free-parking.html",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Belgrado 3 notti (4-7 ago): Agape Downtown",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 366,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/rs/agape-downtown-beograd1.html",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Dom 1: volo NAP-Sofia 14:10",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Lun 2: Sofia: centro, cattedrale Nevskij, Vitosha"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Mar 3: Sofia libera / escursione Rila (opz.)"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Mer 4: check-out",
+            "bus per Belgrado (~8h)"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Gio 5: Belgrado: Kalemegdan, Knez Mihailova"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Ven 6: Belgrado: Skadarlija, Zemun, Sava"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Sab 7: volo Belgrado-NAP"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "interrail-bucarest-sofia",
+      "name": "Interrail: Bucarest - Sofia",
+      "country": "Romania, Bulgaria",
+      "flag": "🌍",
+      "area": "estero",
+      "zone": "tour",
+      "why": "Capitali dell'Est a prezzi bassi: Ryanair diretto su Bucarest, bus di ~7h per Sofia e rientro Wizz diretto.",
+      "vibe": "tour, citta, cultura",
+      "interests": [
+        "tour",
+        "citta",
+        "cultura",
+        "estero",
+        "interrail",
+        "treno",
+        "bus",
+        "budget",
+        "balcani"
+      ],
+      "climate": "Estate calda, 28-34 gradi",
+      "modes": [
+        "volo",
+        "bus"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 20,
+      "foodNote": "20",
+      "localPerPerson": 8,
+      "transferNote": "",
+      "bookingQuery": "Interrail: Bucarest",
+      "highlights": [
+        "Bucarest: Palazzo del Parlamento, Centro Storico",
+        "Sofia: centro e Vitosha"
+      ],
+      "pros": [
+        "Appartamenti molto economici",
+        "2 capitali balcaniche"
+      ],
+      "cons": [
+        "Voli piu cari (237 euro)",
+        "Al limite dei 500 euro",
+        "Solo 2 stati"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo NAP-Bucarest (Ryanair, 1 ago)",
+          "detail": "Ryanair 15:15-18:15 diretto",
+          "perPerson": 122,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20NAP%20to%20OTP%20on%202027-08-01&curr=EUR&hl=it"
+        },
+        {
+          "id": "t1",
+          "label": "Bus Bucarest-Sofia",
+          "detail": "FlixBus/Union Ivkoni ~7h, circa 25-33 euro",
+          "perPerson": 28,
+          "estimate": true,
+          "source": "stima FlixBus/Omio/Obilet",
+          "url": "https://www.flixbus.com/bus-routes/bus-bucharest-sofia"
+        },
+        {
+          "id": "t2",
+          "label": "Volo Sofia-NAP (Wizz Air, 7 ago)",
+          "detail": "Wizz 14:15-15:00 diretto",
+          "perPerson": 115,
+          "estimate": false,
+          "source": "Google Voli, 17-18 dic 2026, solo andata, 1 adulto",
+          "url": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20SOF%20to%20NAP%20on%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Bucarest 3 notti (1-4 ago): New 79 green apartment",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 430,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/ro/new-77-green-apartment.html",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Sofia 3 notti (4-7 ago): 3BDR Top Center Retreat (prezzo rilevato 1-4 ago)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 439,
+          "cancellation": "Cancellazione da verificare su Booking (non verificata)",
+          "url": "https://www.booking.com/hotel/bg/3bdr-top-center-retreat-city-heart-free-parking.html",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Dom 1: volo NAP-Bucarest 15:15",
+            "check-in"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Lun 2: Bucarest: Parlamento, Lipscani"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Mar 3: Bucarest libera, Herastrau"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Mer 4: check-out",
+            "bus per Sofia (~7h)"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Gio 5: Sofia: centro"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Ven 6: Sofia: Vitosha o Rila"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Sab 7: volo Wizz SOF-NAP 14:15"
           ]
         }
       ],
