@@ -350,6 +350,15 @@ export default function App() {
                             </button>
                         ))}
                     </div>
+                    {meta.excluded?.length > 0 && (
+                        <details className="rounded-2xl border border-slate-200 bg-white p-4 text-sm">
+                            <summary className="font-extrabold cursor-pointer">Mete scartate perché sopra {eur(meta.filters?.defaultMax || meta.budgetPerPerson)} a persona ({meta.excluded.length})</summary>
+                            <ul className="mt-2 grid sm:grid-cols-2 gap-x-6 gap-y-1 text-xs text-slate-700">
+                                {meta.excluded.map((e) => <li key={e.name} className="flex justify-between gap-2"><span>{e.name}</span><b>~{eur(e.allIn)}</b></li>)}
+                            </ul>
+                            <p className="text-[11px] text-slate-500 mt-2">Costi totali stimati a persona (trasporto + alloggio + cibo), alcuni con alloggio non verificato.</p>
+                        </details>
+                    )}
                     <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
                         <b>Raccomandazione:</b> {meta.recommendation}
                     </div>

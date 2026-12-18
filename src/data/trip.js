@@ -158,7 +158,237 @@ const trip = {
         }
       ]
     },
-    "recommendation": "Tutte le mete sotto i 500 € a persona (volo/trasporto + alloggio + cibo). Più economiche: Pollino - Morano Calabro ~343 €, Gozo e Malta ~376 €, Lago di Bolsena e Tuscia ~384 €, Matera e Sassi ~390 €. Usa i filtri per interessi, clima e budget: voli e traghetti sono stime, da ricontrollare quando escono le tariffe di agosto 2027."
+    "recommendation": "Tutte le mete sotto i 500 € a persona (volo/trasporto + alloggio + cibo). Più economiche: Pollino - Morano Calabro ~343 €, Gozo e Malta ~376 €, Lago di Bolsena e Tuscia ~384 €, Matera e Sassi ~390 €. Usa i filtri per interessi, clima e budget: voli e traghetti sono stime, da ricontrollare quando escono le tariffe di agosto 2027.",
+    "excluded": [
+      {
+        "name": "Porto (volo FCO 175 + accesso 35, appart. 148 a testa)",
+        "allIn": 501
+      },
+      {
+        "name": "Madrid Alcala de Henares (NAP 136, appart. 207 a testa)",
+        "allIn": 501
+      },
+      {
+        "name": "Roccaraso (Loft Primavera 3361)",
+        "allIn": 503
+      },
+      {
+        "name": "Sperlonga (Zefiro agriturismo 3498; appartamenti 8500)",
+        "allIn": 511
+      },
+      {
+        "name": "Costa dei Trabocchi",
+        "allIn": 519
+      },
+      {
+        "name": "Podgorica/Kotor: solo scalo, 210 EUR (stima)",
+        "allIn": 520
+      },
+      {
+        "name": "Bruxelles",
+        "allIn": 520
+      },
+      {
+        "name": "Tunisi",
+        "allIn": 520
+      },
+      {
+        "name": "Maratea (Casetta Margot 3640)",
+        "allIn": 531
+      },
+      {
+        "name": "Podgorica/Montenegro via aereo",
+        "allIn": 534
+      },
+      {
+        "name": "Spalato",
+        "allIn": 541
+      },
+      {
+        "name": "Madrid centro (NAP 136, appart. 249 a testa)",
+        "allIn": 546
+      },
+      {
+        "name": "Gaeta (La casa di Ulisse 3868)",
+        "allIn": 547
+      },
+      {
+        "name": "Maratea",
+        "allIn": 555
+      },
+      {
+        "name": "Termoli (Molise)",
+        "allIn": 559
+      },
+      {
+        "name": "Lubiana/Bled: solo scalo, 214 EUR (stima)",
+        "allIn": 560
+      },
+      {
+        "name": "Berlino",
+        "allIn": 560
+      },
+      {
+        "name": "Marrakech",
+        "allIn": 560
+      },
+      {
+        "name": "Lisbona (FCO 209 + 35, alloggio non verificato, stima)",
+        "allIn": 560
+      },
+      {
+        "name": "Kaunas",
+        "allIn": 560
+      },
+      {
+        "name": "Praga: nessun volo diretto, 184 EUR con scalo (stima alloggio e cibo)",
+        "allIn": 565
+      },
+      {
+        "name": "Sebenico e Dalmazia (appartamenti da 2370 totali)",
+        "allIn": 580
+      },
+      {
+        "name": "Praia a Mare (Sporting Club 4130)",
+        "allIn": 582
+      },
+      {
+        "name": "Sorrento (appartamenti da 4.320 € per 10, Booking 18 dic)",
+        "allIn": 582
+      },
+      {
+        "name": "Dubrovnik: solo scalo, 168 EUR, alloggi alti in agosto (stima)",
+        "allIn": 590
+      },
+      {
+        "name": "Istanbul: Turkish diretto 372 EUR",
+        "allIn": 590
+      },
+      {
+        "name": "Siviglia (FCO 206 con 9h di scalo + 35)",
+        "allIn": 590
+      },
+      {
+        "name": "Split / Kastela (Croazia): volo easyJet diretto 109 EUR ma appartamenti da 2372 EUR totali",
+        "allIn": 591
+      },
+      {
+        "name": "Malaga (FCO 265 + 35)",
+        "allIn": 600
+      },
+      {
+        "name": "Zagabria-Lubiana-Bled",
+        "allIn": 600
+      },
+      {
+        "name": "Vilnius",
+        "allIn": 610
+      },
+      {
+        "name": "Danzica",
+        "allIn": 616
+      },
+      {
+        "name": "Londra",
+        "allIn": 620
+      },
+      {
+        "name": "Siviglia",
+        "allIn": 620
+      },
+      {
+        "name": "Malaga",
+        "allIn": 620
+      },
+      {
+        "name": "Interrail Global Pass 4 gg (adulti 283 EUR + prenotazioni + alloggi)",
+        "allIn": 620
+      },
+      {
+        "name": "Barcellona",
+        "allIn": 640
+      },
+      {
+        "name": "Maiorca",
+        "allIn": 640
+      },
+      {
+        "name": "Porto",
+        "allIn": 640
+      },
+      {
+        "name": "Riga",
+        "allIn": 640
+      },
+      {
+        "name": "Barcellona (ricerca precedente)",
+        "allIn": 640
+      },
+      {
+        "name": "Varna/Burgas (Mar Nero): nessun volo diretto, 351-566 EUR con scalo",
+        "allIn": 650
+      },
+      {
+        "name": "Lisbona",
+        "allIn": 650
+      },
+      {
+        "name": "Faro",
+        "allIn": 650
+      },
+      {
+        "name": "Helsinki",
+        "allIn": 650
+      },
+      {
+        "name": "Madrid-Toledo-Valencia",
+        "allIn": 650
+      },
+      {
+        "name": "Lisbona-Porto",
+        "allIn": 670
+      },
+      {
+        "name": "Varna (Mar Nero)",
+        "allIn": 674
+      },
+      {
+        "name": "Tallinn",
+        "allIn": 680
+      },
+      {
+        "name": "Amsterdam",
+        "allIn": 690
+      },
+      {
+        "name": "Dublino",
+        "allIn": 700
+      },
+      {
+        "name": "Edimburgo",
+        "allIn": 700
+      },
+      {
+        "name": "Faro/Algarve (NAP 368 con scalo)",
+        "allIn": 700
+      },
+      {
+        "name": "Copenaghen/Svezia/Norvegia/Islanda/Faroe/Scozia",
+        "allIn": 700
+      },
+      {
+        "name": "Costa Azzurra + Liguria (Marsiglia-Nizza-Genova)",
+        "allIn": 700
+      },
+      {
+        "name": "Scanno",
+        "allIn": 950
+      },
+      {
+        "name": "Svizzera (Zurigo-Lucerna-Interlaken)",
+        "allIn": 950
+      }
+    ]
   },
   "destinations": [
     {
@@ -796,368 +1026,6 @@ const trip = {
       ],
       "estimateOnly": false,
       "driveHours": 3
-    },
-    {
-      "id": "palinuro-cilento",
-      "name": "Palinuro (Cilento)",
-      "country": "Italia – Campania",
-      "flag": "🇮🇹",
-      "area": "italia",
-      "zone": "italia",
-      "why": "Mare e grotte del Cilento, tra i piu belli del sud, a meno di 3h in auto.",
-      "vibe": "mare, natura, relax",
-      "interests": [
-        "mare",
-        "natura",
-        "relax",
-        "party"
-      ],
-      "climate": "caldo",
-      "modes": [
-        "auto"
-      ],
-      "carNeeded": true,
-      "foodPerDay": 20,
-      "foodNote": "20",
-      "localPerPerson": 15,
-      "transferNote": "",
-      "bookingQuery": "Palinuro (Cilento)",
-      "highlights": [
-        "Grotta Azzurra e Grotte del Cilento in barca",
-        "Spiaggia del Buondormire e Cala Fortuna",
-        "Capo Palinuro al tramonto",
-        "Centro storico e movida estiva"
-      ],
-      "pros": [
-        "Mare cristallino, grotte",
-        "Auto: nessun volo/traghetto",
-        "Appartamento economico sotto i 2.500 EUR"
-      ],
-      "cons": [
-        "Ultimo tratto di strada lento ad agosto",
-        "Stima tragitto 2h45 senza traffico",
-        "Prezzo Villa Anna con poche recensioni (19)"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "3 auto (Napoli A/R)",
-          "detail": "215 km a tratta, ~2.75h; carburante 0,12 EUR/km + pedaggi ~5 EUR A/R per auto, diviso 10",
-          "perPerson": 17,
-          "estimate": true,
-          "source": "stima km/pedaggi (non verificata su ViaMichelin)",
-          "url": "https://www.google.com/maps/dir/Napoli"
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Casa Vacanze Villa Anna (Palorcio)",
-          "type": "Appartamento",
-          "rating": 8.3,
-          "total": 2398,
-          "cancellation": "da verificare in prenotazione",
-          "url": "https://www.booking.com/hotel/it/villa-anna-palorcio.html?checkin=2027-08-01&checkout=2027-08-07&group_adults=10&no_rooms=3",
-          "estimate": false
-        },
-        {
-          "id": "s1",
-          "name": "B&B Residence Eco Del Mare (fronte spiaggia)",
-          "type": "Appartamento",
-          "rating": 9.1,
-          "total": 3612,
-          "cancellation": "da verificare in prenotazione",
-          "url": "https://www.booking.com/hotel/it/residence-eco-del-mare.html?checkin=2027-08-01&checkout=2027-08-07&group_adults=10&no_rooms=3",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Partenza da Napoli in auto (2h45)",
-            "Check-in e prima spiaggia",
-            "Cena in centro"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Mattina al Buondormire",
-            "Pomeriggio snorkeling",
-            "Aperitivo sul lungomare"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Giro in barca alle grotte (Grotta Azzurra, Calanca)",
-            "Bagno a Cala Fortuna"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Escursione a Marina di Camerota e Cala Bianca",
-            "Cena di pesce"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Giornata relax in spiaggia",
-            "Tramonto a Capo Palinuro"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Trekking a Torre Molpa o gita a Pisciotta",
-            "Serata in paese"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Ultimo bagno",
-            "Rientro a Napoli"
-          ]
-        }
-      ],
-      "estimateOnly": false,
-      "driveHours": 2.75
-    },
-    {
-      "id": "bagnoli-irpino-laceno-irpinia",
-      "name": "Bagnoli Irpino / Laceno (Irpinia)",
-      "country": "Italia – Campania",
-      "flag": "🇮🇹",
-      "area": "italia",
-      "zone": "italia",
-      "why": "Montagna verde e laghetto di Laceno a 1h30 da Napoli: fresco ad agosto e prezzi bassi.",
-      "vibe": "montagna, trekking, natura",
-      "interests": [
-        "montagna",
-        "trekking",
-        "natura",
-        "gastronomia",
-        "relax"
-      ],
-      "climate": "fresco",
-      "modes": [
-        "auto"
-      ],
-      "carNeeded": true,
-      "foodPerDay": 20,
-      "foodNote": "20",
-      "localPerPerson": 10,
-      "transferNote": "",
-      "bookingQuery": "Bagnoli Irpino / Laceno (Irpinia)",
-      "highlights": [
-        "Lago Laceno e Piano Laceno",
-        "Grotte del Caliendo",
-        "Altopiano del Cervialto e Monti Picentini",
-        "Cucina irpina: tartufo, formaggi, Taurasi"
-      ],
-      "pros": [
-        "Fresco ad agosto",
-        "Molto vicino e economico",
-        "Cucina eccellente"
-      ],
-      "cons": [
-        "Niente mare",
-        "Struttura con poche recensioni (12)",
-        "Serve auto per tutto"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "3 auto (Napoli A/R)",
-          "detail": "105 km a tratta, ~1.6h; carburante 0,12 EUR/km + pedaggi ~8 EUR A/R per auto, diviso 10",
-          "perPerson": 10,
-          "estimate": true,
-          "source": "stima km/pedaggi (non verificata su ViaMichelin)",
-          "url": "https://www.google.com/maps/dir/Napoli"
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Villa Antonia (casa vacanze, SP33)",
-          "type": "Appartamento",
-          "rating": 9.3,
-          "total": 2420,
-          "cancellation": "da verificare in prenotazione",
-          "url": "https://www.booking.com/hotel/it/villa-maria-provincia-di-avellino.html?checkin=2027-08-01&checkout=2027-08-07&group_adults=10&no_rooms=3",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo in auto (1h30)",
-            "Check-in",
-            "Passeggiata al Lago Laceno"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Trekking Piano Laceno - Monte Cervialto",
-            "Grigliata"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Grotte del Caliendo",
-            "Pomeriggio al lago"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Gita a Sant'Angelo dei Lombardi e Abbazia del Goleto",
-            "Degustazione vini"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Cascate e trekking in Valle del Calore",
-            "Cena tipica"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Giornata libera: bici/sentieri o Castelvetere sul Calore"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Rientro a Napoli"
-          ]
-        }
-      ],
-      "estimateOnly": false,
-      "driveHours": 1.6
-    },
-    {
-      "id": "castellabate-santa-maria",
-      "name": "Castellabate - Santa Maria",
-      "country": "Italia – Campania",
-      "flag": "🇮🇹",
-      "area": "italia",
-      "zone": "italia",
-      "why": "Costa del Cilento con borgo e spiagge, ad un passo da Napoli.",
-      "vibe": "mare, cultura, relax",
-      "interests": [
-        "mare",
-        "cultura",
-        "relax",
-        "party"
-      ],
-      "climate": "caldo",
-      "modes": [
-        "auto"
-      ],
-      "carNeeded": true,
-      "foodPerDay": 20,
-      "foodNote": "20",
-      "localPerPerson": 10,
-      "transferNote": "",
-      "bookingQuery": "Castellabate",
-      "highlights": [
-        "Borgo medievale di Castellabate (UNESCO)",
-        "Spiaggia del Lido Azzurro",
-        "Punta Licosa",
-        "Trekking al Sentiero degli Dei del Cilento"
-      ],
-      "pros": [
-        "Fronte spiaggia",
-        "Vicino",
-        "Borgo UNESCO"
-      ],
-      "cons": [
-        "Totale al limite del tetto (~497)",
-        "Agosto affollatissimo"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "3 auto (Napoli A/R)",
-          "detail": "125 km a tratta, ~1.75h; carburante 0,12 EUR/km + pedaggi ~5 EUR A/R per auto, diviso 10",
-          "perPerson": 10,
-          "estimate": true,
-          "source": "stima km/pedaggi (non verificata su ViaMichelin)",
-          "url": "https://www.google.com/maps/dir/Napoli"
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Villa Bella Vista Appartamenti (fronte spiaggia, S. Maria)",
-          "type": "Appartamento",
-          "rating": 8.7,
-          "total": 3360,
-          "cancellation": "da verificare in prenotazione",
-          "url": "https://www.booking.com/hotel/it/villa-bella-vista-castellabate.html?checkin=2027-08-01&checkout=2027-08-07&group_adults=10&no_rooms=3",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo in auto (1h45)",
-            "Spiaggia"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Borgo di Castellabate al tramonto"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Punta Licosa e Isolotto",
-            "Snorkeling"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Gita ad Agropoli e Paestum (templi)",
-            "Cena"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Giornata al mare in barca"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Acciaroli e Pioppi (dieta mediterranea)",
-            "Serata"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Rientro"
-          ]
-        }
-      ],
-      "estimateOnly": false,
-      "driveHours": 1.75
     },
     {
       "id": "budapest",
