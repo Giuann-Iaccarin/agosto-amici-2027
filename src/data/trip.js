@@ -16,88 +16,189 @@ const trip = {
     "checkin": "2027-08-01",
     "checkout": "2027-08-07",
     "datesLabel": "Dom 1 – Sab 7 Agosto 2027",
-    "budgetPerPerson": 700,
-    "extraPerPerson": 60,
+    "budgetPerPerson": 500,
+    "extraPerPerson": 0,
     "gradient": "from-orange-600 via-rose-600 to-indigo-900",
-    "description": "9 mete estive a confronto per 10 amici da Napoli, 5-7 giorni nella prima settimana di agosto: costo trasporto + alloggio, cibo, itinerario giorno per giorno e preventivo componibile.",
-    "priceSources": "Alloggi: Booking.com per 10 adulti (1 o 2 unità), 6 notti, verificati il 18 dic 2026 dove indicato. Voli, traghetti e auto: STIME (le tariffe di agosto 2027 non sono ancora in vendita).",
-    "stayCriteria": "Appartamenti/ville per 10 adulti in 2 unità, prezzo totale più basso con voto buono. Dove l'alloggio non è verificato (Sicilia, Sardegna, Malta, Atene) la cifra è una stima.",
+    "description": "Mete economiche tra Italia ed estero per 10 amici da Napoli, 5-7 giorni nella prima settimana di agosto. Filtra per interessi (mare, montagna, lago, cultura, party, trekking...), clima, budget e mezzo di trasporto, poi confronta costi, alloggi, itinerario e preventivo.",
+    "priceSources": "Alloggi: appartamenti per 10 adulti, 6 notti, prezzi del 18 dic 2026 (Booking.com e CozyCozy); cancellazione da controllare sui link. Voli: Google Voli per 1 adulto dove indicato; auto, cibo e mezzi locali: stime.",
+    "stayCriteria": "2 appartamenti o camere per 10 adulti (5+5), prezzo totale più basso con voto buono quando disponibile. Le capienze delle unità vanno confermate sul link Booking prima di prenotare.",
     "transportTitle": "Come arrivare da Napoli",
     "transportNote": "Tutti i prezzi di trasporto sono stime: ricontrolla quando escono le tariffe. In agosto i voli economici per 10 persone possono esaurirsi.",
-    "recommendation": "Saranda in Albania (~615 € a persona tutto incluso) e Gallipoli (~630 €, solo auto) sono le più economiche; Sicilia ~705 € (alloggio da verificare), Valencia ~742 €. Voli e traghetti sono stime: ricontrolla appena escono le tariffe di agosto 2027.",
-    "itineraryNote": "Itinerario indicativo di 7 giorni (6 notti). Con 5 notti salta il giorno centrale più libero.",
-    "footer": "Alloggi controllati il 18 dicembre 2026, trasporti stimati. Non è una prenotazione."
+    "itineraryNote": "Itinerario indicativo di 7 giorni (6 notti). Con 5 notti salta il giorno più libero.",
+    "footer": "Alloggi e voli controllati il 18 dicembre 2026 (voli per 1 adulto: con 10 persone il prezzo può salire); auto, cibo e mezzi locali sono stime. Paesi nordici, Grecia, Albania, Spagna e Portogallo non compaiono: fuori dal tetto di 500 € a persona o esclusi. Non è una prenotazione.",
+    "filters": {
+      "defaultMax": 500,
+      "interests": [
+        {
+          "id": "mare",
+          "label": "Mare",
+          "emoji": "🏖️"
+        },
+        {
+          "id": "isole",
+          "label": "Isole",
+          "emoji": "🏝️"
+        },
+        {
+          "id": "lago",
+          "label": "Lago",
+          "emoji": "🏞️"
+        },
+        {
+          "id": "montagna",
+          "label": "Montagna",
+          "emoji": "⛰️"
+        },
+        {
+          "id": "trekking",
+          "label": "Trekking",
+          "emoji": "🥾"
+        },
+        {
+          "id": "natura",
+          "label": "Natura",
+          "emoji": "🌿"
+        },
+        {
+          "id": "citta",
+          "label": "Città",
+          "emoji": "🏙️"
+        },
+        {
+          "id": "cultura",
+          "label": "Cultura",
+          "emoji": "🏛️"
+        },
+        {
+          "id": "gastronomia",
+          "label": "Cibo",
+          "emoji": "🍝"
+        },
+        {
+          "id": "party",
+          "label": "Party e movida",
+          "emoji": "🎉"
+        },
+        {
+          "id": "relax",
+          "label": "Relax",
+          "emoji": "🧘"
+        },
+        {
+          "id": "avventura",
+          "label": "Avventura",
+          "emoji": "🧗"
+        }
+      ],
+      "climates": [
+        {
+          "id": "caldo",
+          "label": "Caldo (mare)"
+        },
+        {
+          "id": "temperato",
+          "label": "Temperato"
+        },
+        {
+          "id": "fresco",
+          "label": "Fresco (nord/montagna)"
+        }
+      ],
+      "modes": [
+        {
+          "id": "volo",
+          "label": "Volo"
+        },
+        {
+          "id": "treno",
+          "label": "Treno"
+        },
+        {
+          "id": "auto",
+          "label": "Auto"
+        },
+        {
+          "id": "nave",
+          "label": "Nave/traghetto"
+        }
+      ]
+    },
+    "recommendation": "Tutte le mete sotto i 500 € a persona (volo/trasporto + alloggio + cibo). Più economiche: Pollino - Morano Calabro ~343 €, Gozo e Malta ~376 €, Lago di Bolsena e Tuscia ~384 €, Matera e Sassi ~390 €. Usa i filtri per interessi, clima e budget: voli e traghetti sono stime, da ricontrollare quando escono le tariffe di agosto 2027."
   },
   "destinations": [
     {
-      "id": "gallipoli",
-      "name": "Gallipoli / Salento",
-      "country": "Italia",
+      "id": "pollino-morano-calabro",
+      "name": "Pollino - Morano Calabro",
+      "country": "Italia – Calabria",
       "flag": "🇮🇹",
-      "why": "Zero volo, spiagge e movida, alloggio non caro",
-      "vibe": "party+relax",
+      "area": "italia",
+      "why": "Il piu economico: borgo a gradoni nel Parco del Pollino, trekking, rafting sul Lao, fresco in agosto. Circa 343 EUR all-in.",
+      "vibe": "montagna, trekking, natura",
+      "interests": [
+        "montagna",
+        "trekking",
+        "natura",
+        "avventura",
+        "cultura",
+        "gastronomia"
+      ],
+      "climate": "fresco",
+      "modes": [
+        "auto"
+      ],
       "carNeeded": true,
-      "foodPerDay": 40,
-      "foodNote": "40 EUR",
-      "localPerPerson": 10,
-      "transferNote": "Auto condivise (2 auto da 5): carburante e pedaggi nella stima. Parcheggio spesso a pagamento.",
-      "bookingQuery": "Gallipoli",
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Pollino",
       "highlights": [
-        "Centro storico di Gallipoli",
-        "Baia Verde",
-        "Punta Pizzo",
-        "Porto Selvaggio"
+        "Borgo di Morano Calabro a presepe",
+        "Rafting e canyon sul fiume Lao",
+        "Trekking Piani di Pollino e Pino Loricato",
+        "Notte di stelle in alta quota"
       ],
       "pros": [
-        "costo trasporto minimo",
-        "niente limiti bagaglio",
-        "lingua/valuta"
+        "Costo piu basso di tutti",
+        "Fresco in agosto",
+        "Natura e avventura vera",
+        "Mare raggiungibile in 50 min"
       ],
       "cons": [
-        "agosto affollatissimo",
-        "parcheggi difficili",
-        "rating bassi sulle opzioni piu economiche"
+        "Servono le auto per muoversi",
+        "Nessuna spiaggia in loco",
+        "Strade di montagna lunghe"
       ],
       "transport": [
         {
           "id": "t0",
-          "label": "Auto/van o bus+treno",
-          "detail": "NAP-Gallipoli ~4h30 in auto, 2 auto da 5 in condivisione benzina+pedaggi",
-          "perPerson": 60,
+          "label": "Auto (3 auto, 3-4 persone)",
+          "detail": "Napoli - Morano Calabro circa 215 km via A3 senza pedaggio, A/R 430 km: carburante circa 49 EUR/auto diviso 3,3 persone",
+          "perPerson": 15,
           "estimate": true,
-          "source": "stima",
-          "url": null
+          "source": "Stima: km Google Maps x 0,114 EUR/km, A3 gratuita",
+          "url": "https://www.google.com/maps/dir/Napoli/Morano+Calabro"
         }
       ],
       "stays": [
         {
           "id": "s0",
-          "name": "Dimora San Felice - I limoni",
-          "type": "appartamento",
-          "rating": 7.1,
-          "total": 2198,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/it/dimora-san-felice-i-limoni.html",
+          "name": "Pollino House",
+          "type": "Appartamento",
+          "rating": 9.2,
+          "total": 1527,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/pollino-house.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
           "estimate": false
         },
         {
           "id": "s1",
-          "name": "Villa Errico",
-          "type": "appartamento",
-          "rating": 8.1,
-          "total": 2558,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/it/villa-errico.html",
-          "estimate": false
-        },
-        {
-          "id": "s2",
-          "name": "San Gabriele Relais",
-          "type": "B&B",
-          "rating": 9.4,
-          "total": 2763,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/it/san-gabriele-relais.html",
+          "name": "Casa Lanzara dimora storica",
+          "type": "Appartamento",
+          "rating": 9.3,
+          "total": 2380,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/casa-lanzara.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
           "estimate": false
         }
       ],
@@ -105,972 +206,1894 @@ const trip = {
         {
           "title": "Giorno 1 – 1 Ago",
           "steps": [
-            "Arrivo in auto, check-in",
-            "Aperitivo e cena nel centro storico di Gallipoli"
+            "Partenza da Napoli in auto",
+            "arrivo a Morano",
+            "spesa e passeggiata nel borgo al tramonto"
           ]
         },
         {
           "title": "Giorno 2 – 2 Ago",
           "steps": [
-            "Mare a Baia Verde",
-            "Pranzo in lido",
-            "Sera: passeggiata sul lungomare e locali"
+            "Trekking Piano di Campolongo e Pollino",
+            "pranzo al sacco",
+            "cena tipica"
           ]
         },
         {
           "title": "Giorno 3 – 3 Ago",
           "steps": [
-            "Punta Pizzo",
-            "Pranzo",
-            "Pomeriggio relax",
-            "Cena di pesce"
+            "Rafting sul Lao",
+            "pomeriggio relax",
+            "serata in piazza"
           ]
         },
         {
           "title": "Giorno 4 – 4 Ago",
           "steps": [
-            "Escursione a Porto Selvaggio",
-            "Pranzo al sacco",
-            "Sera libera"
+            "Gole del Raganello e Ponte del Diavolo",
+            "Civita borgo arbereshe"
           ]
         },
         {
           "title": "Giorno 5 – 5 Ago",
           "steps": [
-            "Otranto e Grotta Zinzulusa in giornata",
-            "Cena a Santa Maria di Leuca"
+            "Mare di Scalea o Praia a Mare (50 min)",
+            "bagno e aperitivo"
           ]
         },
         {
           "title": "Giorno 6 – 6 Ago",
           "steps": [
-            "Giorno libero: spiaggia e barca",
-            "Festa di gruppo in serata"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Ultimo bagno",
-            "Check-out",
-            "Rientro a Napoli"
-          ]
-        }
-      ],
-      "estimateOnly": false
-    },
-    {
-      "id": "saranda",
-      "name": "Saranda (Riviera albanese)",
-      "country": "Albania",
-      "flag": "🇦🇱",
-      "why": "Il mare piu economico: cibo e alloggi molto bassi",
-      "vibe": "relax+beach",
-      "carNeeded": false,
-      "foodPerDay": 30,
-      "foodNote": "30 EUR",
-      "localPerPerson": 15,
-      "transferNote": "Trasferimento Tirana-Saranda ~4-5h in bus/minivan (stima ~15 €/persona in loco).",
-      "bookingQuery": "Saranda",
-      "highlights": [
-        "Ksamil",
-        "Butrinti",
-        "Blue Eye",
-        "Corfu in giornata in traghetto"
-      ],
-      "pros": [
-        "alloggio e cibo piu economici",
-        "mare turchese"
-      ],
-      "cons": [
-        "trasferimento Tirana-Saranda ~4-5h",
-        "volo da verificare"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "Volo NAP-Tirana o ferry Bari-Durazzo + bus",
-          "detail": "tratta e prezzo non verificati per ago 2027 (voli non ancora in vendita/da controllare)",
-          "perPerson": 200,
-          "estimate": true,
-          "source": "stima",
-          "url": null
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "MILI'S Apartments",
-          "type": "appartamento",
-          "rating": 9.5,
-          "total": 1296,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/al/milis-apartments.html",
-          "estimate": false
-        },
-        {
-          "id": "s1",
-          "name": "Apartments Cikuli",
-          "type": "appartamento",
-          "rating": 8.8,
-          "total": 1440,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/al/apartments-cikuli.html",
-          "estimate": false
-        },
-        {
-          "id": "s2",
-          "name": "Mariana Apartments",
-          "type": "appartamento",
-          "rating": 9.1,
-          "total": 1569,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/al/mariana.html",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo a Tirana, bus/minivan per Saranda",
-            "Cena sul lungomare"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Spiaggia di Saranda",
-            "Pranzo",
-            "Tramonto e cena"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Ksamil (spiagge e isolotti)",
-            "Pranzo",
-            "Sera a Saranda"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Butrinti (UNESCO)",
-            "Pomeriggio al mare"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Blue Eye e Gjirokastra",
-            "Cena tipica"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Giornata libera o escursione a Corfù in traghetto"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Check-out",
-            "Trasferimento a Tirana",
-            "Volo per Napoli"
-          ]
-        }
-      ],
-      "estimateOnly": false
-    },
-    {
-      "id": "sicilia",
-      "name": "Sicilia (Palermo / San Vito lo Capo)",
-      "country": "Italia",
-      "flag": "🇮🇹",
-      "why": "Traghetto notturno da Napoli o volo Wizz Palermo dal marzo 2027",
-      "vibe": "relax+culture",
-      "carNeeded": true,
-      "foodPerDay": 40,
-      "foodNote": "40 EUR",
-      "localPerPerson": 35,
-      "transferNote": "Noleggio auto condiviso (stima ~35 €/persona).",
-      "bookingQuery": "San Vito Lo Capo",
-      "highlights": [
-        "Mondello",
-        "Cefalu",
-        "Scopello",
-        "Zingaro"
-      ],
-      "pros": [
-        "no volo",
-        "cibo"
-      ],
-      "cons": [
-        "auto necessaria",
-        "alloggio non verificato"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "Traghetto notte NAP-Palermo o volo Wizz",
-          "detail": "Wizz NAP-Palermo apre mar 2027; prezzi ago non verificati",
-          "perPerson": 90,
-          "estimate": true,
-          "source": "stima",
-          "url": null
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Appartamenti (da cercare su Booking)",
-          "type": "appartamento",
-          "rating": null,
-          "total": 2400,
-          "cancellation": "n/d",
-          "url": "",
-          "estimate": true
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo a Palermo (nave o volo)",
-            "Centro storico e street food"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Mondello",
-            "Pranzo",
-            "Sera a Palermo"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Trasferimento a San Vito lo Capo",
-            "Spiaggia",
-            "Cena"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Riserva dello Zingaro",
-            "Calette e bagni"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Scopello e Tonnara",
-            "Pranzo",
-            "Tramonto"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Cefalù in giornata",
-            "Cena di pesce"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Check-out",
-            "Rientro a Napoli"
-          ]
-        }
-      ],
-      "estimateOnly": true
-    },
-    {
-      "id": "valencia",
-      "name": "Valencia",
-      "country": "Spagna",
-      "flag": "🇪🇸",
-      "why": "Citta con spiaggia, appartamenti grandi vicino al mare",
-      "vibe": "party+culture",
-      "carNeeded": false,
-      "foodPerDay": 45,
-      "foodNote": "45 EUR",
-      "localPerPerson": 15,
-      "transferNote": "Metro e bus dall'aeroporto (stima).",
-      "bookingQuery": "Valencia",
-      "highlights": [
-        "Citta delle Arti e Scienze",
-        "Malvarrosa",
-        "Albufera",
-        "paella"
-      ],
-      "pros": [
-        "tutto a piedi/metro",
-        "nessuna auto"
-      ],
-      "cons": [
-        "caldo forte",
-        "bagagli low cost"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "Volo diretto Wizz Air",
-          "detail": "Wizz Air NAP-Valencia segnalata nelle rotte da dic 2026; prezzo ago 2027 non verificato",
-          "perPerson": 180,
-          "estimate": true,
-          "source": "stima",
-          "url": null
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Close to the sea, 170 m2 apartment + bikes",
-          "type": "appartamento",
-          "rating": 8.8,
-          "total": 1720,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/es/close-to-the-sea-large-170-m2-apartment-bikes.html",
-          "estimate": false
-        },
-        {
-          "id": "s1",
-          "name": "The Central House Valencia Mercado Central",
-          "type": "ostello",
-          "rating": null,
-          "total": 2062,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/es/camila-hostel-valencia.html",
-          "estimate": true
-        },
-        {
-          "id": "s2",
-          "name": "Apartamento B Cube",
-          "type": "appartamento",
-          "rating": 8.9,
-          "total": 2239,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/es/apartamento-b-cube-by-mimood.html",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo e check-in",
-            "Cena nel Carmen"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Città delle Arti e delle Scienze",
-            "Cena in Ruzafa"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Spiaggia della Malvarrosa",
-            "Pranzo con paella",
-            "Sera sul Cabanyal"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Albufera in barca al tramonto",
-            "Cena"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Mercato Centrale",
-            "Centro storico",
-            "Torre Serrans"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Giornata libera: bici sul Turia o spiaggia",
-            "Serata di gruppo"
+            "Castello normanno",
+            "giro in bici",
+            "cena con salumi locali"
           ]
         },
         {
           "title": "Giorno 7 – 7 Ago",
           "steps": [
             "Colazione",
-            "Volo per Napoli"
+            "ultimo giro nel borgo",
+            "rientro a Napoli"
           ]
         }
       ],
       "estimateOnly": false
     },
     {
-      "id": "corfu",
-      "name": "Corfu",
-      "country": "Grecia",
-      "flag": "🇬🇷",
-      "why": "Isola verde, B&B e hotel con piscina per gruppi",
-      "vibe": "relax+beach",
-      "carNeeded": true,
-      "foodPerDay": 40,
-      "foodNote": "40 EUR",
-      "localPerPerson": 35,
-      "transferNote": "Noleggio auto/quad condiviso (stima ~35 €/persona).",
-      "bookingQuery": "Corfù",
-      "highlights": [
-        "Corfu Town",
-        "Paleokastritsa",
-        "Canal d'Amour Sidari",
-        "Spiagge nord"
-      ],
-      "pros": [
-        "alloggi con rating alto",
-        "tipicamente greco"
-      ],
-      "cons": [
-        "trasporto lungo/incerto",
-        "auto o quad"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "Traghetto Brindisi/Bari-Igoumenitsa + bus/nave, o volo con scalo",
-          "detail": "no volo diretto NAP confermato; prezzo non verificato",
-          "perPerson": 220,
-          "estimate": true,
-          "source": "stima",
-          "url": null
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Villa Tasos (Acharavi, piscina)",
-          "type": "appartamento",
-          "rating": 7.8,
-          "total": 1740,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/gr/villa-tasos.html",
-          "estimate": false
-        },
-        {
-          "id": "s1",
-          "name": "Corfu Sunflower Apartments (Benitses)",
-          "type": "appartamento",
-          "rating": 9.3,
-          "total": 1944,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/gr/corfu-sunflower-appartments.html",
-          "estimate": false
-        },
-        {
-          "id": "s2",
-          "name": "Alessandro (Sidari, aparthotel con piscina)",
-          "type": "aparthotel",
-          "rating": 9.4,
-          "total": 2508,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/gr/alessandro.html",
-          "estimate": false
-        },
-        {
-          "id": "s3",
-          "name": "Tranquil Apartments Corfu (Kontokali)",
-          "type": "appartamento",
-          "rating": 9.5,
-          "total": 3258,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/gr/renos-apartments.html",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo (traghetto o volo)",
-            "Check-in",
-            "Cena a Corfu Town"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Corfu Town (Liston, fortezza)",
-            "Pranzo",
-            "Sera"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Paleokastritsa e barca nelle grotte"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Canal d'Amour a Sidari",
-            "Spiagge del nord"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Giornata libera di mare",
-            "Barbecue in villa"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Gita a Paxos/Antipaxos in barca o Benitses"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Check-out",
-            "Rientro a Napoli"
-          ]
-        }
-      ],
-      "estimateOnly": false
-    },
-    {
-      "id": "spalato",
-      "name": "Spalato (Split) + Hvar",
-      "country": "Croazia",
-      "flag": "🇭🇷",
-      "why": "Classico estivo, party a Hvar e giri in barca",
-      "vibe": "party+culture",
-      "carNeeded": false,
-      "foodPerDay": 45,
-      "foodNote": "45 EUR",
-      "localPerPerson": 30,
-      "transferNote": "Traghetti per Hvar/Brač e bus (stima).",
-      "bookingQuery": "Spalato",
-      "highlights": [
-        "Palazzo di Diocleziano",
-        "Hvar",
-        "Krka",
-        "Brac"
-      ],
-      "pros": [
-        "molto bello"
-      ],
-      "cons": [
-        "alloggio piu caro",
-        "pochi collegamenti diretti"
-      ],
-      "transport": [
-        {
-          "id": "t0",
-          "label": "Volo con scalo o traghetto Bari/Ancona-Spalato",
-          "detail": "no volo diretto NAP confermato; prezzo non verificato",
-          "perPerson": 200,
-          "estimate": true,
-          "source": "stima",
-          "url": null
-        }
-      ],
-      "stays": [
-        {
-          "id": "s0",
-          "name": "Apartments F&A",
-          "type": "appartamento",
-          "rating": 9.2,
-          "total": 2372,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/hr/apartman.html",
-          "estimate": false
-        },
-        {
-          "id": "s1",
-          "name": "Apartments Bonus and private parking",
-          "type": "appartamento",
-          "rating": 9,
-          "total": 2754,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/hr/apartments-bonus.html",
-          "estimate": false
-        },
-        {
-          "id": "s2",
-          "name": "Fab 'n' Chic Apartments",
-          "type": "appartamento",
-          "rating": 8,
-          "total": 2760,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/hr/fab-39-n-39-chic.html",
-          "estimate": false
-        },
-        {
-          "id": "s3",
-          "name": "Apartments Selak",
-          "type": "appartamento",
-          "rating": 9,
-          "total": 3259,
-          "cancellation": "non verificata (da controllare su Booking)",
-          "url": "https://www.booking.com/hotel/hr/apartment-selak.html",
-          "estimate": false
-        }
-      ],
-      "itinerary": [
-        {
-          "title": "Giorno 1 – 1 Ago",
-          "steps": [
-            "Arrivo a Spalato",
-            "Palazzo di Diocleziano",
-            "Cena"
-          ]
-        },
-        {
-          "title": "Giorno 2 – 2 Ago",
-          "steps": [
-            "Spalato: Riva, Marjan, spiaggia Bačvice"
-          ]
-        },
-        {
-          "title": "Giorno 3 – 3 Ago",
-          "steps": [
-            "Traghetto per Hvar",
-            "Passeggiata e sera nei locali"
-          ]
-        },
-        {
-          "title": "Giorno 4 – 4 Ago",
-          "steps": [
-            "Hvar: spiaggia e giro delle isole Pakleni"
-          ]
-        },
-        {
-          "title": "Giorno 5 – 5 Ago",
-          "steps": [
-            "Rientro a Spalato",
-            "Pomeriggio libero"
-          ]
-        },
-        {
-          "title": "Giorno 6 – 6 Ago",
-          "steps": [
-            "Escursione alle cascate di Krka o Trogir"
-          ]
-        },
-        {
-          "title": "Giorno 7 – 7 Ago",
-          "steps": [
-            "Check-out",
-            "Rientro (volo o traghetto)"
-          ]
-        }
-      ],
-      "estimateOnly": false
-    },
-    {
-      "id": "sardegna",
-      "name": "Sardegna (Olbia / Costa Smeralda)",
-      "country": "Italia",
+      "id": "matera-e-sassi",
+      "name": "Matera e Sassi",
+      "country": "Italia – Basilicata",
       "flag": "🇮🇹",
-      "why": "Mare top, traghetto notturno da Napoli (Cagliari) o Civitavecchia",
-      "vibe": "relax+beach",
+      "area": "italia",
+      "why": "Citta Unesco con Sassi, gravine e mare vicino: cultura a prezzo basso anche ad agosto. Circa 390 EUR all-in.",
+      "vibe": "cultura, citta, gastronomia",
+      "interests": [
+        "cultura",
+        "citta",
+        "gastronomia",
+        "natura",
+        "relax"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "auto",
+        "treno"
+      ],
       "carNeeded": true,
-      "foodPerDay": 45,
-      "foodNote": "45 EUR",
-      "localPerPerson": 40,
-      "transferNote": "Auto indispensabile (stima ~40 €/persona).",
-      "bookingQuery": "Olbia",
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Matera",
       "highlights": [
-        "Maddalena",
-        "Cala Gonone",
-        "Costa Smeralda"
+        "Sassi di Matera e chiese rupestri",
+        "Parco della Murgia e belvedere",
+        "Crapiatta e pane di Matera",
+        "Metaponto per un bagno"
       ],
       "pros": [
-        "mare bellissimo"
+        "Citta bellissima e unica",
+        "Prezzo basso",
+        "Mare a 45 min",
+        "Cibo ottimo"
       ],
       "cons": [
-        "agosto carissimo",
-        "auto necessaria"
+        "Molto caldo in agosto",
+        "Sassi in salita",
+        "Parcheggi centro limitati"
       ],
       "transport": [
         {
           "id": "t0",
-          "label": "Traghetto NAP-Cagliari o auto+nave",
-          "detail": "costi non verificati",
-          "perPerson": 120,
+          "label": "Auto (3 auto)",
+          "detail": "Napoli - Matera circa 235 km, A/R 470 km: carburante circa 54 EUR + pedaggi stimati circa 24 EUR per auto",
+          "perPerson": 24,
           "estimate": true,
-          "source": "stima",
-          "url": null
+          "source": "Stima: km x 0,114 EUR/km + pedaggi",
+          "url": "https://www.google.com/maps/dir/Napoli/Matera"
         }
       ],
       "stays": [
         {
           "id": "s0",
-          "name": "Appartamenti (da cercare su Booking)",
-          "type": "appartamento",
-          "rating": null,
-          "total": 3200,
-          "cancellation": "n/d",
-          "url": "",
-          "estimate": true
+          "name": "Casa SantoStefano",
+          "type": "Appartamento",
+          "rating": 9.2,
+          "total": 1906,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/casa-santo-stefano-matera.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
         }
       ],
       "itinerary": [
         {
           "title": "Giorno 1 – 1 Ago",
           "steps": [
-            "Arrivo (traghetto notturno o volo)",
-            "Check-in"
+            "Arrivo a Matera",
+            "Sassi Barisano e Caveoso al tramonto"
           ]
         },
         {
           "title": "Giorno 2 – 2 Ago",
           "steps": [
-            "Spiagge di Porto Cervo e Costa Smeralda"
+            "Chiese rupestri e Casa Grotta",
+            "Parco della Murgia con vista sui Sassi"
           ]
         },
         {
           "title": "Giorno 3 – 3 Ago",
           "steps": [
-            "La Maddalena in barca"
+            "Gravina di Matera e ponte tibetano",
+            "aperitivo in terrazza"
           ]
         },
         {
           "title": "Giorno 4 – 4 Ago",
           "steps": [
-            "Cala Gonone e grotte (escursione)"
+            "Giornata di mare a Metaponto Lido (45 min)"
           ]
         },
         {
           "title": "Giorno 5 – 5 Ago",
           "steps": [
-            "San Teodoro / La Cinta",
-            "Aperitivo"
+            "Altamura (pane) e Castel del Monte oppure Venosa",
+            "cena tipica"
           ]
         },
         {
           "title": "Giorno 6 – 6 Ago",
           "steps": [
-            "Giornata libera di mare"
+            "Craco paese fantasma",
+            "Pisticci e calanchi"
           ]
         },
         {
           "title": "Giorno 7 – 7 Ago",
           "steps": [
-            "Check-out",
-            "Rientro a Napoli"
+            "Colazione sulle terrazze",
+            "rientro a Napoli"
           ]
         }
       ],
-      "estimateOnly": true
+      "estimateOnly": false
     },
     {
-      "id": "malta",
-      "name": "Malta (Sliema / St Julian's)",
+      "id": "lago-di-bolsena-e-tuscia",
+      "name": "Lago di Bolsena e Tuscia",
+      "country": "Italia – Lazio",
+      "flag": "🇮🇹",
+      "area": "italia",
+      "why": "Lago balneabile con borghi etruschi, Orvieto, Civita e terme libere. Circa 384 EUR all-in.",
+      "vibe": "lago, relax, natura",
+      "interests": [
+        "lago",
+        "relax",
+        "natura",
+        "cultura",
+        "gastronomia"
+      ],
+      "climate": "temperato",
+      "modes": [
+        "auto",
+        "treno"
+      ],
+      "carNeeded": true,
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Lago di Bolsena",
+      "highlights": [
+        "Bagno nel lago di Bolsena",
+        "Civita di Bagnoregio",
+        "Orvieto e il Duomo",
+        "Terme libere di Viterbo"
+      ],
+      "pros": [
+        "Lago pulito",
+        "Alloggio economico",
+        "Borghi bellissimi",
+        "Clima temperato"
+      ],
+      "cons": [
+        "Pedaggi A1",
+        "Viaggio lungo",
+        "Niente mare"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Auto (3 auto)",
+          "detail": "Napoli - Bolsena circa 335 km via A1, A/R 670 km: carburante circa 76 EUR + pedaggi circa 50 EUR per auto",
+          "perPerson": 38,
+          "estimate": true,
+          "source": "Stima: km x 0,114 EUR/km + pedaggi A1",
+          "url": "https://www.google.com/maps/dir/Napoli/Bolsena"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Bolsena Holiday House (fronte lago)",
+          "type": "Appartamento",
+          "rating": 7.8,
+          "total": 1714,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/bolsena-holiday-house.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Casa Lago",
+          "type": "Appartamento",
+          "rating": 8.8,
+          "total": 2400,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/casa-lago-bolsena.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Meridiano 12",
+          "type": "Appartamento",
+          "rating": 8.6,
+          "total": 2460,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/meridiano-12.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Viaggio da Napoli",
+            "arrivo a Bolsena",
+            "tramonto sul lago"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Spiaggia del lago e borgo medievale di Bolsena"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Orvieto e Duomo",
+            "Pozzo di San Patrizio"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Civita di Bagnoregio",
+            "Lubriano",
+            "cena in agriturismo"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Isola Bisentina in barca",
+            "Capodimonte e Marta"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Terme libere del Bullicame a Viterbo",
+            "centro medievale"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultimo bagno nel lago",
+            "rientro a Napoli"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "lago-trasimeno-castiglione-del-lago",
+      "name": "Lago Trasimeno - Castiglione del Lago",
+      "country": "Italia – Umbria",
+      "flag": "🇮🇹",
+      "area": "italia",
+      "why": "Lago caldo e poco profondo con isole e borghi, appartamento con piscina. Circa 465 EUR all-in.",
+      "vibe": "lago, relax, cultura",
+      "interests": [
+        "lago",
+        "relax",
+        "cultura",
+        "natura",
+        "gastronomia"
+      ],
+      "climate": "temperato",
+      "modes": [
+        "auto",
+        "treno"
+      ],
+      "carNeeded": true,
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Lago Trasimeno",
+      "highlights": [
+        "Isola Maggiore e Isola Polvese",
+        "Rocca del Leone di Castiglione",
+        "Perugia e Assisi vicine",
+        "Tramonti sul lago"
+      ],
+      "pros": [
+        "Lago senza onde",
+        "Piscina nell'alloggio",
+        "Molte citta d'arte vicine"
+      ],
+      "cons": [
+        "Trasporto piu caro",
+        "Viaggio lungo",
+        "Non e mare"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Auto (3 auto)",
+          "detail": "Napoli - Castiglione del Lago circa 400 km via A1, A/R 800 km: carburante circa 91 EUR + pedaggi circa 70 EUR per auto",
+          "perPerson": 48,
+          "estimate": true,
+          "source": "Stima: km x 0,114 EUR/km + pedaggi A1",
+          "url": "https://www.google.com/maps/dir/Napoli/Castiglione+del+Lago"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "La Cuccaia Lago Trasimeno (piscina)",
+          "type": "Appartamento",
+          "rating": 9.2,
+          "total": 2420,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/alloggio-turistico-trasimeno-ii.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "I SEE LAKE",
+          "type": "Appartamento",
+          "rating": 9.4,
+          "total": 2568,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/i-see-lake.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Arrivo",
+            "centro storico e Rocca del Leone"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Spiaggia del lago",
+            "canoa o SUP"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Traghetto per Isola Maggiore",
+            "merletti"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Isola Polvese",
+            "bici e pic-nic"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Perugia o Assisi",
+            "cena tipica"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Cortona e Montepulciano",
+            "relax in piscina"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Colazione",
+            "rientro a Napoli"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "norcia-e-monti-sibillini",
+      "name": "Norcia e Monti Sibillini",
+      "country": "Italia – Umbria",
+      "flag": "🇮🇹",
+      "area": "italia",
+      "why": "Altopiani fioriti, trekking sui Sibillini e gastronomia di Norcia; fresco. Circa 475 EUR all-in.",
+      "vibe": "montagna, trekking, natura",
+      "interests": [
+        "montagna",
+        "trekking",
+        "natura",
+        "gastronomia",
+        "cultura"
+      ],
+      "climate": "fresco",
+      "modes": [
+        "auto"
+      ],
+      "carNeeded": true,
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Norcia",
+      "highlights": [
+        "Altopiano di Castelluccio",
+        "Lago di Pilato e Monte Vettore",
+        "Norcia: salumi e tartufo",
+        "Gole dell'Infernaccio"
+      ],
+      "pros": [
+        "Ottimo per trekking",
+        "Fresco",
+        "Cibo eccellente"
+      ],
+      "cons": [
+        "Niente mare",
+        "Pedaggi",
+        "Sentieri impegnativi"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Auto (3 auto)",
+          "detail": "Napoli - Norcia circa 330 km, A/R 660 km: carburante circa 75 EUR + pedaggi circa 50 EUR per auto",
+          "perPerson": 38,
+          "estimate": true,
+          "source": "Stima: km x 0,114 EUR/km + pedaggi",
+          "url": "https://www.google.com/maps/dir/Napoli/Norcia"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Agriturismo Castelfranco - appartamenti",
+          "type": "Appartamento",
+          "rating": 9.2,
+          "total": 2623,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/agriturismo-castelfranco-appartamenti-norcia.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Arrivo a Norcia",
+            "centro e cena con salumi"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Altopiano di Castelluccio e Piano Grande",
+            "pic-nic"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Trekking Lago di Pilato (Forca di Presta)"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Gole dell'Infernaccio",
+            "Eremo di San Leonardo"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Cascia e Santa Rita",
+            "Cascata delle Marmore"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata libera: bici o parapendio",
+            "aperitivo in piazza"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Colazione con prodotti locali",
+            "rientro a Napoli"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "sulmona-maiella-e-gran-sasso",
+      "name": "Sulmona - Maiella e Gran Sasso",
+      "country": "Italia – Abruzzo",
+      "flag": "🇮🇹",
+      "area": "italia",
+      "why": "Base tra Maiella, Gran Sasso e laghi: eremi, trekking, confetti. Circa 491 EUR all-in con appartamento (383 con affittacamere).",
+      "vibe": "montagna, trekking, natura",
+      "interests": [
+        "montagna",
+        "trekking",
+        "natura",
+        "cultura",
+        "gastronomia",
+        "lago"
+      ],
+      "climate": "fresco",
+      "modes": [
+        "auto"
+      ],
+      "carNeeded": true,
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Sulmona",
+      "highlights": [
+        "Eremo di Celestino V e Maiella",
+        "Lago di Scanno e Gole del Sagittario",
+        "Campo Imperatore",
+        "Confetti e arrosticini"
+      ],
+      "pros": [
+        "Fresco e verde",
+        "Molta natura e cultura",
+        "Viaggio breve"
+      ],
+      "cons": [
+        "Niente mare",
+        "Appartamento al limite del budget",
+        "Servono le auto"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Auto (3 auto)",
+          "detail": "Napoli - Sulmona circa 215 km via Isernia/Castel di Sangro, A/R 430 km",
+          "perPerson": 16,
+          "estimate": true,
+          "source": "Stima: km x 0,114 EUR/km",
+          "url": "https://www.google.com/maps/dir/Napoli/Sulmona"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "La Perla di Sulmona",
+          "type": "Appartamento",
+          "rating": 7.8,
+          "total": 3000,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/la-perla-di-sulmona.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Arrivo a Sulmona",
+            "Piazza Garibaldi",
+            "cena con arrosticini"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Eremo di Sant'Onofrio e Maiella",
+            "trekking facile"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Gole del Sagittario",
+            "lago di Scanno"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Campo Imperatore e Gran Sasso",
+            "pic-nic"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Rocca Calascio e Santo Stefano di Sessanio"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata libera: bici in Valle Peligna",
+            "cena in agriturismo"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Mercato e confetti",
+            "rientro a Napoli"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "scalea-riviera-dei-cedri",
+      "name": "Scalea - Riviera dei Cedri",
+      "country": "Italia – Calabria",
+      "flag": "🇮🇹",
+      "area": "italia",
+      "why": "Il mare piu economico trovato, appartamento fronte spiaggia, a meno di 3 ore. Circa 459 EUR all-in.",
+      "vibe": "mare, relax, party",
+      "interests": [
+        "mare",
+        "relax",
+        "party",
+        "natura",
+        "gastronomia"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "auto",
+        "treno"
+      ],
+      "carNeeded": true,
+      "foodPerDay": 24,
+      "foodNote": "24",
+      "localPerPerson": 7,
+      "transferNote": "",
+      "bookingQuery": "Scalea",
+      "highlights": [
+        "Spiaggia di Scalea e Torre Talao",
+        "Isola di Dino (Praia a Mare)",
+        "Centro storico di Scalea",
+        "Maratea a 20 min"
+      ],
+      "pros": [
+        "Mare vero a costo contenuto",
+        "Autostrada gratuita",
+        "Vita serale"
+      ],
+      "cons": [
+        "Agosto affollato",
+        "Lidi a pagamento",
+        "Solo 14 recensioni"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Auto (3 auto)",
+          "detail": "Napoli - Scalea circa 270 km via A3 senza pedaggio, A/R 540 km: carburante circa 62 EUR/auto",
+          "perPerson": 19,
+          "estimate": true,
+          "source": "Stima: km x 0,114 EUR/km, A3 gratuita",
+          "url": "https://www.google.com/maps/dir/Napoli/Scalea"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Mare Apartment 4 (fronte spiaggia)",
+          "type": "Appartamento",
+          "rating": 8.0,
+          "total": 2652,
+          "cancellation": "da verificare; prezzo verificato su Booking",
+          "url": "https://www.booking.com/hotel/it/mare-apartment-scalea.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Arrivo",
+            "lungomare e primo bagno"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Spiaggia di Scalea",
+            "aperitivo e cena di pesce"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Praia a Mare e Isola di Dino in barca"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Gita a Maratea (Cristo Redentore) e spiagge"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Centro storico di Scalea",
+            "Torre Talao",
+            "serata"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata di mare libero",
+            "beach volley"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Colazione",
+            "rientro a Napoli"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "country": "Ungheria",
+      "flag": "🇭🇺",
+      "area": "estero",
+      "why": "Volo diretto Ryanair e capitale low cost con terme, ruin pub e Danubio: citta e party al giusto prezzo.",
+      "vibe": "citta, cultura, party",
+      "interests": [
+        "citta",
+        "cultura",
+        "party",
+        "gastronomia",
+        "relax"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "volo"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 28,
+      "foodNote": "28",
+      "localPerPerson": 17,
+      "transferNote": "",
+      "bookingQuery": "Budapest",
+      "highlights": [
+        "Terme Szechenyi o Gellert",
+        "Ruin pub nel quartiere ebraico",
+        "Bastione dei Pescatori e Parlamento",
+        "Crociera sul Danubio di sera"
+      ],
+      "pros": [
+        "Volo diretto Ryanair economico",
+        "Cibo e birra molto economici",
+        "Terme, notte e cultura nello stesso posto",
+        "Appartamenti per 10 centrali"
+      ],
+      "cons": [
+        "Piena estate molto caldo (30+ gradi)",
+        "Alcuni appartamenti economici sono in zona rumorosa party",
+        "Bagagli Ryanair a pagamento"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo A/R NAP-BUD (Ryanair, diretto)",
+          "detail": "Prezzo per 1 adulto, 1-7 ago 2027, Google Voli del 18 dic 2026 (solo bagaglio a mano; trolley/stiva a parte)",
+          "perPerson": 127,
+          "estimate": true,
+          "source": "Google Voli",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20BUD%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Mojito Apartment in the Party District (Erzsebetvaros)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 1432,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/hu/mojito-apartment-in-the-party-district.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Des!gn Apartments FashionStreet",
+          "type": "Appartamento",
+          "rating": 7.4,
+          "total": 1675,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/hu/fashionstreet-top-location-suites.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Base One Apartment",
+          "type": "Appartamento",
+          "rating": 7.4,
+          "total": 1869,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/hu/bold-base-apartment.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Arrivo con volo Ryanair, check-in appartamento",
+            "passeggiata lungo il Danubio",
+            "cena con langos e gulasch"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Buda: Castello, Bastione dei Pescatori, Chiesa di Mattia",
+            "Colle Gellert al tramonto"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Pest: Parlamento, Basilica di Santo Stefano, Via Vaci",
+            "Mercato Centrale"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Terme Szechenyi mattina",
+            "Parco Vajdahunyad",
+            "sera nei ruin pub (Szimpla)"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Quartiere ebraico, Sinagoga, Memoriale Scarpe sul Danubio",
+            "Ponte delle Catene",
+            "crociera serale"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata libera: Margit Island o Anse Gellert",
+            "shopping e cibo di strada"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultima colazione, saluti, volo di ritorno a Napoli"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "bratislava-con-gita-a-vienna",
+      "name": "Bratislava (con gita a Vienna)",
+      "country": "Slovacchia",
+      "flag": "🇸🇰",
+      "area": "estero",
+      "why": "Volo diretto Wizz tra i piu economici (91 EUR), centro storico piccolo e Vienna a un'ora di treno.",
+      "vibe": "citta, cultura, gastronomia",
+      "interests": [
+        "citta",
+        "cultura",
+        "gastronomia",
+        "relax",
+        "natura"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "volo",
+        "treno"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 30,
+      "foodNote": "30",
+      "localPerPerson": 20,
+      "transferNote": "",
+      "bookingQuery": "Bratislava (con gita a Vienna)",
+      "highlights": [
+        "Castello di Bratislava e vista sul Danubio",
+        "Centro storico pedonale",
+        "Gita a Vienna (1 ora di treno)",
+        "Dolci Colline e vigneti Piccoli Carpazi"
+      ],
+      "pros": [
+        "Volo piu economico trovato (91 EUR)",
+        "Centro compatto e tutto a piedi",
+        "Vienna facilmente raggiungibile",
+        "Alloggio economico"
+      ],
+      "cons": [
+        "Meno vita notturna di Budapest",
+        "Tassa di soggiorno alta (circa 21 EUR a persona, inclusa)",
+        "Citta piccola: bastano 2 giorni"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo A/R NAP-BTS (Wizz Air, diretto)",
+          "detail": "Prezzo per 1 adulto, 1-7 ago 2027, Google Voli del 18 dic 2026 (solo bagaglio a mano; trolley/stiva a parte)",
+          "perPerson": 91,
+          "estimate": true,
+          "source": "Google Voli",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20BTS%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Apartment Olivia - Old Town, AC",
+          "type": "Appartamento",
+          "rating": 8.3,
+          "total": 1375,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/sk/downtown-apartment-olivia.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Pleasant apartment under the Bratislava castle",
+          "type": "Appartamento",
+          "rating": 7.2,
+          "total": 1196,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/sk/luxury-apartment-undet-the-bratislava-castle.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Apartment Paula - Old Town",
+          "type": "Appartamento",
+          "rating": 8.4,
+          "total": 1503,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/sk/apartment-paula-old-town.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Volo Wizz Air, arrivo e check-in nel centro storico",
+            "cena con bryndzove halusky"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Castello di Bratislava, Cattedrale di San Martino",
+            "Ponte UFO al tramonto"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Gita a Vienna in treno: Stephansdom, Ring, Naschmarkt"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Giornata nei vigneti/Piccoli Carpazi o bagno al lago Zlate Piesky"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Cammino lungo il Danubio, Blue Church, mercati",
+            "sera nei pub del centro"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Visita facoltativa Devin Castle o giornata relax"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultima colazione, trasferimento e volo di ritorno"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "sofia-con-monte-vitosha-e-rila",
+      "name": "Sofia (con Monte Vitosha e Rila)",
+      "country": "Bulgaria",
+      "flag": "🇧🇬",
+      "area": "estero",
+      "why": "Citta economicissima con montagna alle porte: trekking su Vitosha e monastero di Rila.",
+      "vibe": "citta, cultura, montagna",
+      "interests": [
+        "citta",
+        "cultura",
+        "montagna",
+        "trekking",
+        "natura",
+        "gastronomia"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "volo"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 22,
+      "foodNote": "22",
+      "localPerPerson": 25,
+      "transferNote": "",
+      "bookingQuery": "Sofia (con Monte Vitosha",
+      "highlights": [
+        "Cattedrale Alexander Nevsky",
+        "Trekking Monte Vitosha (Cherni Vrah)",
+        "Monastero di Rila (UNESCO)",
+        "Cibo e birra tra i piu economici d'Europa"
+      ],
+      "pros": [
+        "Alloggio piu economico del gruppo (circa 84 EUR a testa)",
+        "Vita molto economica: pasto 6-8 EUR",
+        "Montagna e citta insieme",
+        "Appartamenti 3 stanze con parcheggio"
+      ],
+      "cons": [
+        "Volo Wizz tra i piu cari della lista (181 EUR)",
+        "Nessun mare vicino",
+        "Orari volo da verificare"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo A/R NAP-SOF (Wizz Air, diretto)",
+          "detail": "Prezzo per 1 adulto, 1-7 ago 2027, Google Voli del 18 dic 2026 (solo bagaglio a mano; trolley/stiva a parte)",
+          "perPerson": 181,
+          "estimate": true,
+          "source": "Google Voli",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20SOF%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "3BDR, Top Center Retreat, Sofia Heart, free parking",
+          "type": "Appartamento",
+          "rating": 8.2,
+          "total": 839,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/bg/3bdr-top-center-retreat-city-heart-free-parking.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "3BDR, Prime Center, Heart of City, free parking",
+          "type": "Appartamento",
+          "rating": 9.7,
+          "total": 866,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/bg/3bdr-prime-center-amp-heart-of-city-amp-free-parking.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "4BR Central Retreat by BulgarianHomes",
+          "type": "Appartamento",
+          "rating": 7,
+          "total": 980,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/bg/4br-central-retreat.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Volo Wizz Air, check-in",
+            "passeggiata su Vitosha Blvd e cena shopska"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Free walking tour: Alexander Nevsky, Rotonda di San Giorgio, Serdika"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Giornata trekking Monte Vitosha (Cherni Vrah, 2290 m)"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Gita al Monastero di Rila e Foresta dei Sette Laghi (facoltativa)"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Mercati (Zhenski Pazar), musei, Boyana Church"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata relax nei parchi (Borisova Gradina)",
+            "serata nei rooftop economici"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultima colazione, volo di ritorno"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "cracovia-volo-su-katowice",
+      "name": "Cracovia (volo su Katowice)",
+      "country": "Polonia",
+      "flag": "🇵🇱",
+      "area": "estero",
+      "why": "Volo diretto Ryanair per Katowice a 108 EUR; Cracovia a 1h20 con Auschwitz e miniere di sale.",
+      "vibe": "citta, cultura, gastronomia",
+      "interests": [
+        "citta",
+        "cultura",
+        "gastronomia",
+        "party"
+      ],
+      "climate": "temperato",
+      "modes": [
+        "volo",
+        "treno"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 25,
+      "foodNote": "25",
+      "localPerPerson": 20,
+      "transferNote": "",
+      "bookingQuery": "Cracovia (volo su Katowice)",
+      "highlights": [
+        "Rynek Glowny e Panni di Sukiennice",
+        "Auschwitz-Birkenau (visita guidata)",
+        "Miniere di sale di Wieliczka",
+        "Kazimierz e quartiere ebraico"
+      ],
+      "pros": [
+        "Volo diretto 108 EUR",
+        "Cibo e alloggio molto economici",
+        "Cultura, storia e vita notturna"
+      ],
+      "cons": [
+        "Atterraggio a Katowice: 1h20 per Cracovia",
+        "Orari treno/bus da verificare",
+        "Auschwitz impegnativo emotivamente"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo A/R NAP-KTW (Ryanair, diretto)",
+          "detail": "Prezzo per 1 adulto, 1-7 ago 2027, Google Voli del 18 dic 2026 (solo bagaglio a mano; trolley/stiva a parte)",
+          "perPerson": 108,
+          "estimate": true,
+          "source": "Google Voli",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20KTW%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Corner House Residence (Cracovia)",
+          "type": "Appartamento",
+          "rating": 8.3,
+          "total": 1093,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/duplex-penthouse-with-hammock.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Corner Apartments",
+          "type": "Appartamento",
+          "rating": 7.5,
+          "total": 1141,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/corner-house-residence.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "P&J Apartments Floriańska",
+          "type": "Appartamento",
+          "rating": 8.1,
+          "total": 1266,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/florianskaapartmenthouse.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Volo Ryanair per Katowice, treno per Cracovia",
+            "check-in",
+            "cena di pierogi"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Rynek Glowny, Chiesa di Santa Maria, Collina del Wawel"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Kazimierz, ex fabbrica Schindler, bar e locali serali"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Auschwitz-Birkenau con visita guidata (prenotare in anticipo)"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Miniere di sale di Wieliczka",
+            "pomeriggio Planty"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata libera: bici sul fiume Vistola o shopping",
+            "cena di saluto"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultima colazione, treno per Katowice e volo di ritorno"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "zakopane-e-monti-tatra-volo-su-katowice",
+      "name": "Zakopane e Monti Tatra (volo su Katowice)",
+      "country": "Polonia",
+      "flag": "🇵🇱",
+      "area": "estero",
+      "why": "Montagna fresca d'estate: sentieri Tatra, Morskie Oko, terme e cucina di montagna a prezzi bassi.",
+      "vibe": "montagna, trekking, natura",
+      "interests": [
+        "montagna",
+        "trekking",
+        "natura",
+        "relax",
+        "avventura",
+        "nord",
+        "lago"
+      ],
+      "climate": "fresco",
+      "modes": [
+        "volo"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 28,
+      "foodNote": "28",
+      "localPerPerson": 30,
+      "transferNote": "",
+      "bookingQuery": "Zakopane",
+      "highlights": [
+        "Lago Morskie Oko",
+        "Salita al Giewont o Kasprowy Wierch",
+        "Terme Chocholow",
+        "Krupowki e cucina Gorale (oscypek)"
+      ],
+      "pros": [
+        "Clima fresco ad agosto",
+        "Trekking per tutti i livelli",
+        "Case vacanze per 10 persone a prezzi bassi",
+        "Volo diretto Ryanair 108 EUR"
+      ],
+      "cons": [
+        "Trasferimento bus di 2h30 per tratta",
+        "Alta stagione, prenotare molto presto",
+        "Meteo variabile con temporali pomeridiani"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo A/R NAP-KTW (Ryanair, diretto)",
+          "detail": "Prezzo per 1 adulto, 1-7 ago 2027, Google Voli del 18 dic 2026 (solo bagaglio a mano; trolley/stiva a parte)",
+          "perPerson": 108,
+          "estimate": true,
+          "source": "Google Voli",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20KTW%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "Domki Harenda (casa vacanze)",
+          "type": "Casa vacanze",
+          "rating": 8.7,
+          "total": 1141,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/domki-przy-studni.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Apartamenty Kierpcowka Zakopane",
+          "type": "Appartamento",
+          "rating": 8.7,
+          "total": 1206,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/apartamenty-kierpcowka-b2-1-zakopane.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Alpini Apartamenty",
+          "type": "Appartamento",
+          "rating": 9.2,
+          "total": 1290,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/alpini-apartamenty.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Volo per Katowice, bus per Zakopane",
+            "check-in",
+            "cena di montagna"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Via Krupowki, Gubalowka in funicolare, tramonto sui Tatra"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Trekking Morskie Oko (lago glaciale) e rientro"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Salita al Giewont o gita a Kasprowy Wierch in funivia"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Terme Chocholow o giornata relax"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Gita Gola di Koscieliska o Dolina Chocholowska",
+            "sera barbecue"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultima colazione, bus e volo di ritorno"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "varsavia",
+      "name": "Varsavia",
+      "country": "Polonia",
+      "flag": "🇵🇱",
+      "area": "estero",
+      "why": "Capitale polacca con musei, parchi e milk bar a prezzi bassi, volo diretto Wizz. Budget stretto (487 EUR).",
+      "vibe": "citta, cultura, gastronomia",
+      "interests": [
+        "citta",
+        "cultura",
+        "gastronomia",
+        "party"
+      ],
+      "climate": "temperato",
+      "modes": [
+        "volo"
+      ],
+      "carNeeded": false,
+      "foodPerDay": 25,
+      "foodNote": "25",
+      "localPerPerson": 0,
+      "transferNote": "",
+      "bookingQuery": "Varsavia",
+      "highlights": [
+        "Citta Vecchia ricostruita (UNESCO)",
+        "Museo dell'Insurrezione e POLIN",
+        "Milk bar e pierogi a pochi euro",
+        "Parco Lazienki e concerti di Chopin"
+      ],
+      "pros": [
+        "Cibo molto economico",
+        "Musei di livello e centro rilassato",
+        "Volo diretto"
+      ],
+      "cons": [
+        "Budget molto stretto (487 EUR, margine 13 EUR)",
+        "Volo Wizz poco meno economico di Budapest",
+        "Nessun mare, meno scenografica"
+      ],
+      "transport": [
+        {
+          "id": "t0",
+          "label": "Volo A/R NAP-WAW (Wizz Air, diretto)",
+          "detail": "Prezzo per 1 adulto, 1-7 ago 2027, Google Voli del 18 dic 2026 (solo bagaglio a mano; trolley/stiva a parte)",
+          "perPerson": 171,
+          "estimate": true,
+          "source": "Google Voli",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20WAW%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=it"
+        }
+      ],
+      "stays": [
+        {
+          "id": "s0",
+          "name": "COSER Apartments Warsaw City Centre",
+          "type": "Appartamento",
+          "rating": 8.3,
+          "total": 1408,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/apartament-na-zelaznej.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Apartamenty Media Park (Praga)",
+          "type": "Aparthotel",
+          "rating": 8.6,
+          "total": 1412,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/media-park.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "A.G-Apartamenty Warszawa Centrum",
+          "type": "Appartamento",
+          "rating": 8.1,
+          "total": 1545,
+          "cancellation": "Non verificata: controllare la politica sull'annuncio",
+          "url": "https://www.booking.com/hotel/pl/ag-apartamenty-metro-swietokrzyska.html?checkin=2027-08-01&checkout=2027-08-07&no_rooms=2&group_adults=10&selected_currency=EUR",
+          "estimate": false
+        }
+      ],
+      "itinerary": [
+        {
+          "title": "Giorno 1 – 1 Ago",
+          "steps": [
+            "Volo Wizz Air, check-in",
+            "cena in un milk bar"
+          ]
+        },
+        {
+          "title": "Giorno 2 – 2 Ago",
+          "steps": [
+            "Citta Vecchia, Piazza del Castello, Barbacane"
+          ]
+        },
+        {
+          "title": "Giorno 3 – 3 Ago",
+          "steps": [
+            "Museo dell'Insurrezione di Varsavia e POLIN"
+          ]
+        },
+        {
+          "title": "Giorno 4 – 4 Ago",
+          "steps": [
+            "Parco Lazienki, concerto di Chopin",
+            "Palazzo della Cultura"
+          ]
+        },
+        {
+          "title": "Giorno 5 – 5 Ago",
+          "steps": [
+            "Quartiere Praga, murales e locali alternativi"
+          ]
+        },
+        {
+          "title": "Giorno 6 – 6 Ago",
+          "steps": [
+            "Giornata libera: Vistola e spiagge urbane",
+            "shopping"
+          ]
+        },
+        {
+          "title": "Giorno 7 – 7 Ago",
+          "steps": [
+            "Ultima colazione, volo di ritorno"
+          ]
+        }
+      ],
+      "estimateOnly": false
+    },
+    {
+      "id": "gozo-e-malta",
+      "name": "Gozo e Malta",
       "country": "Malta",
       "flag": "🇲🇹",
-      "why": "Isola inglese, vita notturna e snorkeling",
-      "vibe": "party+culture",
+      "area": "estero",
+      "why": "Volo Ryanair diretto da Napoli (1h20) a 83 euro e casa con piscina per 10 a ~139 euro a testa: l'unica meta di mare estera davvero low cost.",
+      "vibe": "mare, isole, cultura",
+      "interests": [
+        "mare",
+        "isole",
+        "cultura",
+        "relax",
+        "gastronomia",
+        "avventura"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "volo"
+      ],
       "carNeeded": false,
-      "foodPerDay": 40,
-      "foodNote": "40 EUR",
-      "localPerPerson": 20,
-      "transferNote": "Bus e Gozo/Comino ferry (stima).",
-      "bookingQuery": "Sliema",
+      "foodPerDay": 22,
+      "foodNote": "22",
+      "localPerPerson": 0,
+      "transferNote": "",
+      "bookingQuery": "Gozo",
       "highlights": [
-        "Comino",
-        "La Valletta",
-        "St Julian's"
+        "Valletta e le Tre Citta",
+        "Comino e Laguna Blu",
+        "Cittadella di Victoria e Ramla Bay a Gozo",
+        "Mdina e le scogliere di Dingli"
       ],
       "pros": [
-        "inglese",
-        "bus"
+        "Volo diretto di 1h20",
+        "Casa con piscina: costo a testa basso",
+        "Mare e cultura insieme",
+        "Inglese diffuso"
       ],
       "cons": [
-        "caro",
-        "caldo"
+        "Un solo volo a 83: con 10 persone il prezzo puo salire",
+        "Una sola casa verificata sotto i 1500 euro",
+        "Agosto molto caldo e affollato",
+        "Traghetto Gozo-Malta da aggiungere (pochi euro)"
       ],
       "transport": [
         {
           "id": "t0",
-          "label": "Volo diretto (da verificare)",
-          "detail": "rotta NAP-Malta non confermata per 2027",
-          "perPerson": 200,
+          "label": "Volo A/R NAP-MLA",
+          "detail": "Ryanair diretto 14:50-16:10, A/R 1-7 ago 2027, solo bagaglio a mano. Alternative con scalo 184-189.",
+          "perPerson": 83,
           "estimate": true,
-          "source": "stima",
-          "url": null
+          "source": "Google Voli, 18 dic 2026 (1 adulto; con 10 persone il prezzo puo salire)",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20MLA%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=en"
         }
       ],
       "stays": [
         {
           "id": "s0",
-          "name": "Appartamenti (da cercare su Booking)",
-          "type": "appartamenti",
+          "name": "Casa con piscina a In-Nadur (Gozo), 10 posti (Airbnb via CozyCozy)",
+          "type": "Appartamento",
           "rating": null,
-          "total": 2800,
-          "cancellation": "n/d",
-          "url": "",
-          "estimate": true
+          "total": 1390,
+          "cancellation": "da verificare sull'annuncio",
+          "url": "https://www.cozycozy.com/it/search/Malta%2C%20Malta/2027-08-01/2027-08-07/1-10-0/results",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Casa 250 m2 con piscina a In-Nadur, 10 posti (Booking via CozyCozy)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 2050,
+          "cancellation": "da verificare",
+          "url": "https://www.cozycozy.com/it/search/Malta%2C%20Malta/2027-08-01/2027-08-07/1-10-0/results",
+          "estimate": false
+        },
+        {
+          "id": "s2",
+          "name": "Casa 800 m2 con piscina a Is-Swieqi, 12 posti",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 1999,
+          "cancellation": "da verificare",
+          "url": "https://www.cozycozy.com/it/search/Malta%2C%20Malta/2027-08-01/2027-08-07/1-10-0/results",
+          "estimate": false
         }
       ],
       "itinerary": [
         {
           "title": "Giorno 1 – 1 Ago",
           "steps": [
-            "Arrivo e check-in a Sliema",
-            "Cena a St Julian's"
+            "Volo NAP-MLA",
+            "Arrivo a Gozo (traghetto da Cirkewwa)",
+            "Check-in casa a In-Nadur",
+            "Cena in paese"
           ]
         },
         {
           "title": "Giorno 2 – 2 Ago",
           "steps": [
-            "La Valletta e Tre Città in giornata"
+            "Victoria (Rabat)",
+            "Cittadella",
+            "Mercato",
+            "Ramla Bay e spiaggia"
           ]
         },
         {
           "title": "Giorno 3 – 3 Ago",
           "steps": [
-            "Gita a Gozo e Comino (Laguna Blu)"
+            "Dwejra: Finestra Azzurra",
+            "Giro in barca",
+            "Tramonto a Xlendi"
           ]
         },
         {
           "title": "Giorno 4 – 4 Ago",
           "steps": [
-            "Giornata di mare a Golden Bay / Mellieħa"
+            "Traghetto per Malta",
+            "Valletta",
+            "Upper Barrakka",
+            "Tre Citta"
           ]
         },
         {
           "title": "Giorno 5 – 5 Ago",
           "steps": [
-            "Mdina e scogliere di Dingli",
-            "Sera a Paceville"
+            "Comino: Laguna Blu in barca",
+            "Snorkeling",
+            "Rientro serale"
           ]
         },
         {
           "title": "Giorno 6 – 6 Ago",
           "steps": [
-            "Giornata libera: snorkeling"
+            "Mdina",
+            "Scogliere di Dingli",
+            "Mellieha Bay",
+            "Cena tipica"
           ]
         },
         {
           "title": "Giorno 7 – 7 Ago",
           "steps": [
-            "Check-out",
-            "Volo per Napoli"
+            "Mattinata relax in piscina",
+            "Traghetto e aeroporto",
+            "Volo MLA-NAP"
           ]
         }
       ],
-      "estimateOnly": true
+      "estimateOnly": false
     },
     {
-      "id": "atene-isole",
-      "name": "Atene + Isole (Naxos / Paros)",
-      "country": "Grecia",
-      "flag": "🇬🇷",
-      "why": "Wizz Air Atene da ~56 EUR a giugno, poi traghetto",
-      "vibe": "party+culture",
+      "id": "nizza-e-costa-azzurra",
+      "name": "Nizza e Costa Azzurra",
+      "country": "Francia",
+      "flag": "🇫🇷",
+      "area": "estero",
+      "why": "Volo diretto Wizz Air a 100 euro e un appartamento a 90 euro a testa: Costa Azzurra low cost, ma con un solo alloggio a quel prezzo.",
+      "vibe": "mare, citta, cultura",
+      "interests": [
+        "mare",
+        "citta",
+        "cultura",
+        "gastronomia",
+        "relax"
+      ],
+      "climate": "caldo",
+      "modes": [
+        "volo"
+      ],
       "carNeeded": false,
-      "foodPerDay": 45,
-      "foodNote": "45 EUR",
-      "localPerPerson": 30,
-      "transferNote": "Traghetti per le isole inclusi solo in parte nella stima.",
-      "bookingQuery": "Atene",
+      "foodPerDay": 35,
+      "foodNote": "35",
+      "localPerPerson": 0,
+      "transferNote": "",
+      "bookingQuery": "Nizza",
       "highlights": [
-        "Acropoli",
-        "Naxos",
-        "Paros"
+        "Promenade des Anglais e Vieux Nice",
+        "Collina del Castello",
+        "Monaco e Monte Carlo in treno",
+        "Eze e Villefranche-sur-Mer"
       ],
       "pros": [
-        "isole famose"
+        "Volo diretto di 1h30",
+        "Appartamento a 90 euro a testa",
+        "Treni locali economici per Monaco e Cannes",
+        "Cultura, mare e cena fuori"
       ],
       "cons": [
-        "agosto molto caro",
-        "traghetti"
+        "Un solo alloggio sotto i 1500 euro: se salta, il budget non regge",
+        "Solo 3 recensioni",
+        "Cibo caro: si risparmia cucinando",
+        "Agosto affollato e spiagge libere piccole"
       ],
       "transport": [
         {
           "id": "t0",
-          "label": "Volo Wizz NAP-Atene + traghetto",
-          "detail": "56 EUR visto per giugno; agosto non verificato",
-          "perPerson": 280,
+          "label": "Volo A/R NAP-NCE",
+          "detail": "Wizz Air diretto 09:10-10:40, A/R 1-7 ago 2027. easyJet diretto a 121-124. Solo bagaglio a mano.",
+          "perPerson": 100,
           "estimate": true,
-          "source": "stima",
-          "url": null
+          "source": "Google Voli, 18 dic 2026 (1 adulto)",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20NAP%20to%20NCE%20on%202027-08-01%20through%202027-08-07&curr=EUR&hl=en"
         }
       ],
       "stays": [
         {
           "id": "s0",
-          "name": "Appartamenti (da cercare su Booking)",
-          "type": "appartamenti",
+          "name": "Appartamento 90 m2, 4 camere, 10 posti, a 850 m dal centro (Nizza)",
+          "type": "Appartamento",
           "rating": null,
-          "total": 3000,
-          "cancellation": "n/d",
-          "url": "",
-          "estimate": true
+          "total": 900,
+          "cancellation": "da verificare",
+          "url": "https://www.cozycozy.com/it/search/Nice%2C%20Francia/2027-08-01/2027-08-07/1-10-0/results",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Appartamento a Nizza, 5.7 km dal centro, 10 posti (Airbnb)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 2592,
+          "cancellation": "da verificare",
+          "url": "https://www.cozycozy.com/it/search/Nice%2C%20Francia/2027-08-01/2027-08-07/1-10-0/results",
+          "estimate": false
         }
       ],
       "itinerary": [
         {
           "title": "Giorno 1 – 1 Ago",
           "steps": [
-            "Arrivo ad Atene",
-            "Plaka e cena"
+            "Volo NAP-NCE",
+            "Check-in appartamento",
+            "Promenade des Anglais",
+            "Cena a Vieux Nice"
           ]
         },
         {
           "title": "Giorno 2 – 2 Ago",
           "steps": [
-            "Acropoli e Museo",
-            "Sera a Monastiraki"
+            "Vieux Nice",
+            "Cours Saleya",
+            "Colline du Chateau",
+            "Tramonto"
           ]
         },
         {
           "title": "Giorno 3 – 3 Ago",
           "steps": [
-            "Traghetto per Paros (Naoussa)",
-            "Check-in"
+            "Giornata di spiaggia a Nizza",
+            "Aperitivo sul porto"
           ]
         },
         {
           "title": "Giorno 4 – 4 Ago",
           "steps": [
-            "Paros: spiagge e Lefkes"
+            "Treno per Monaco",
+            "Monte Carlo",
+            "Palazzo del Principe"
           ]
         },
         {
           "title": "Giorno 5 – 5 Ago",
           "steps": [
-            "Traghetto per Naxos",
-            "Chora e Portara"
+            "Eze Village",
+            "Villefranche-sur-Mer",
+            "Bagno a Cap d'Ail"
           ]
         },
         {
           "title": "Giorno 6 – 6 Ago",
           "steps": [
-            "Naxos: spiaggia di Plaka e Agios Prokopios"
+            "Antibes e Cannes in treno",
+            "Passeggiata sulla Croisette"
           ]
         },
         {
           "title": "Giorno 7 – 7 Ago",
           "steps": [
-            "Rientro ad Atene",
-            "Volo per Napoli"
+            "Mercato e colazione",
+            "Ultimo bagno",
+            "Volo NCE-NAP"
           ]
         }
       ],
-      "estimateOnly": true
+      "estimateOnly": false
     }
   ]
 };
