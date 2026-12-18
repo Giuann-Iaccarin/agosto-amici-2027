@@ -112,7 +112,7 @@ export default function App() {
     const [foodOverride, setFoodOverride] = useState(saved.foodOverride || {});
     const [origCounts, setOrigCounts] = useState(saved.origCounts || {});
     const [copied, setCopied] = useState(false);
-    const [flt, setFlt] = useState({ area: 'all', interests: [], match: 'any', climate: 'all', mode: 'all', maxPP: meta.filters?.defaultMax || 0, sort: 'costo' });
+    const [flt, setFlt] = useState({ area: 'all', zone: 'all', interests: [], match: 'any', climate: 'all', mode: 'all', maxPP: meta.filters?.defaultMax || 0, sort: 'costo' });
     const setF = (patch) => setFlt((f) => ({ ...f, ...patch }));
     const toggleInterest = (id) =>
         setFlt((f) => ({ ...f, interests: f.interests.includes(id) ? f.interests.filter((x) => x !== id) : [...f.interests, id] }));
@@ -143,6 +143,7 @@ export default function App() {
     const passes = (s) => {
         const d = s.d;
         if (flt.area !== 'all' && d.area !== flt.area) return false;
+        if (flt.zone !== 'all' && d.zone !== flt.zone) return false;
         if (flt.climate !== 'all' && d.climate !== flt.climate) return false;
         if (flt.mode !== 'all' && !(d.modes || [d.mode]).includes(flt.mode)) return false;
         if (flt.maxPP && s.q.perPerson > flt.maxPP) return false;
@@ -248,7 +249,7 @@ export default function App() {
                     <section id="filtri" className="scroll-mt-20 bg-white rounded-2xl border border-slate-200 shadow-md p-5 space-y-4">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                             <h2 className="text-xl font-extrabold">🎯 Trova la meta giusta: filtri per interessi</h2>
-                            <button type="button" onClick={() => setFlt({ area: 'all', interests: [], match: 'any', climate: 'all', mode: 'all', maxPP: meta.filters?.defaultMax || 0, sort: 'costo' })} className="text-xs font-bold text-indigo-600 cursor-pointer">Azzera filtri</button>
+                            <button type="button" onClick={() => setFlt({ area: 'all', zone: 'all', interests: [], match: 'any', climate: 'all', mode: 'all', maxPP: meta.filters?.defaultMax || 0, sort: 'costo' })} className="text-xs font-bold text-indigo-600 cursor-pointer">Azzera filtri</button>
                         </div>
                         <div>
                             <div className="text-xs font-bold text-slate-500 mb-1.5">Dove</div>
@@ -272,6 +273,16 @@ export default function App() {
                                 ))}
                             </div>
                         </div>
+                        {meta.filters.zones && (
+                            <div>
+                                <div className="text-xs font-bold text-slate-500 mb-1.5">Zona</div>
+                                <div className="flex flex-wrap gap-2">
+                                    {[{ id: 'all', label: 'Tutte' }, ...meta.filters.zones].map((z) => (
+                                        <button key={z.id} type="button" onClick={() => setF({ zone: z.id })} className={`px-3 py-1.5 rounded-full text-xs font-extrabold border cursor-pointer ${flt.zone === z.id ? 'bg-slate-950 text-white border-slate-950' : 'bg-white border-slate-300'}`}>{z.label}</button>
+                                    ))}
+                                </div>
+                            </div>
+                        )}
                         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
                             <label className="flex flex-col gap-1 font-semibold text-slate-600">Clima ad agosto
                                 <select value={flt.climate} onChange={(e) => setF({ climate: e.target.value })} className="rounded-lg border border-slate-300 bg-white px-2 py-2 text-sm font-bold">
@@ -367,7 +378,8 @@ export default function App() {
                                 <p className="text-sm text-slate-600 mt-1">{active.why}</p>
                                 <div className="flex flex-wrap gap-2 mt-2 text-[11px] font-bold">
                                     {active.vibe && <span className="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800">{active.vibe}</span>}
-                                    {active.carNeeded && <span className="px-2 py-0.5 rounded-full bg-slate-200 text-slate-700">🚗 auto utile/necessaria</span>}
+                                    {active.driveHours ? <span className="px-2 py-0.5 rounded-full bg-slate-200 text-slate-700">🚗 ~{active.driveHours}h da Napoli</span> : null}
+                                    {active.carNeeded && !active.driveHours && <span className="px-2 py-0.5 rounded-full bg-slate-200 text-slate-700">🚗 auto utile/necessaria</span>}
                                     <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">posizione #{rank} su {destinations.length} per costo</span>
                                 </div>
                             </div>
